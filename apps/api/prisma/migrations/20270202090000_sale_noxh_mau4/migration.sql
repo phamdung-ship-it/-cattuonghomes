@@ -1,0 +1,6 @@
+ALTER TABLE "sale_noxh_file" ADD COLUMN "booking_id" UUID,
+  ADD COLUMN "unit_text" TEXT NOT NULL DEFAULT '',
+  ADD COLUMN "sale_plan" TEXT NOT NULL DEFAULT 'RENT',
+  ADD COLUMN "bank_account" TEXT NOT NULL DEFAULT '',
+  ADD COLUMN "sxd_note" TEXT NOT NULL DEFAULT '',
+  ADD COLUMN "reviews" JSONB NOT NULL DEFAULT '[]';

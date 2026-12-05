@@ -1,0 +1,5 @@
+ifcopenshell==0.9.0.post1
+numpy==2.5.5
+psutil==7.2.2
+ezdxf==1.4.5
+shapely==2.2.0

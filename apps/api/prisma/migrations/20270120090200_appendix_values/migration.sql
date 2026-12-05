@@ -1,0 +1,1 @@
+ALTER TABLE "sale_appendix" ADD COLUMN "request_no" TEXT NOT NULL DEFAULT '', ADD COLUMN "value_before" DECIMAL(18,0), ADD COLUMN "value_after" DECIMAL(18,0), ADD COLUMN "new_schedule" TEXT NOT NULL DEFAULT '', ADD COLUMN "approval_level" TEXT NOT NULL DEFAULT '';

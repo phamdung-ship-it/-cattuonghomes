@@ -1,0 +1,5 @@
+ALTER TABLE "cash_plan_line" ADD COLUMN "department" TEXT NOT NULL DEFAULT '',
+ADD COLUMN "priority" TEXT NOT NULL DEFAULT '',
+ADD COLUMN "collection_prob" INTEGER,
+ADD COLUMN "reject_reason" TEXT NOT NULL DEFAULT '',
+ADD COLUMN "source" TEXT NOT NULL DEFAULT 'USER';

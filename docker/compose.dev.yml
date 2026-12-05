@@ -1,0 +1,12 @@
+# Local database only. Stop it with `npm run db:down` when done; it is not meant to run all day.
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: home
+      POSTGRES_PASSWORD: home
+      POSTGRES_DB: erp_for_home
+    ports: ["5440:5432"]
+    volumes: [db:/var/lib/postgresql]
+volumes:
+  db:

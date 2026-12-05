@@ -1,0 +1,909 @@
+{
+ "competencies": [
+  {
+   "code": "C1",
+   "name": "Liêm chính và tuân thủ",
+   "group": "CORE",
+   "definition": "Hành xử đúng pháp luật, quy chế, đạo đức nghề nghiệp; bảo vệ lợi ích Khối và khách hàng; minh bạch về xung đột lợi ích.",
+   "levels": {
+    "2": "Thực hiện đúng quy trình, phân cấp; báo cáo khi phát hiện sai lệch.",
+    "3": "Chủ động từ chối, cảnh báo việc trái quy định; giữ bí mật thông tin; chịu trách nhiệm về sản phẩm của mình.",
+    "4": "Xây dựng và duy trì văn hóa tuân thủ trong bộ phận; xử lý tình huống xung đột lợi ích một cách công khai."
+   }
+  },
+  {
+   "code": "C2",
+   "name": "Hướng kết quả và kỷ luật thực thi",
+   "group": "CORE",
+   "definition": "Cam kết mục tiêu đo lường được, theo đuổi đến cùng, quản lý ưu tiên và thời hạn.",
+   "levels": {
+    "2": "Hoàn thành việc được giao đúng hạn, đúng chất lượng.",
+    "3": "Tự đặt mục tiêu, lập kế hoạch tuần, chủ động tháo gỡ vướng mắc; đạt ≥ 90% KPI.",
+    "4": "Dẫn dắt bộ phận đạt mục tiêu dưới áp lực; tái phân bổ nguồn lực khi có thay đổi."
+   }
+  },
+  {
+   "code": "C3",
+   "name": "Tư duy dữ liệu và làm việc với AI",
+   "group": "CORE",
+   "definition": "Ra quyết định dựa trên số liệu trên hệ thống; sử dụng thành thạo ERP và trợ lý AI của vị trí; kiểm chứng đầu ra của AI trước khi dùng.",
+   "levels": {
+    "2": "Nhập liệu đúng, đủ, kịp thời; dùng được các chức năng cơ bản của ERP và trợ lý AI.",
+    "3": "Tự xây báo cáo từ dữ liệu hệ thống; giao việc lặp lại cho AI, rà soát và chịu trách nhiệm về đầu ra; đề xuất ít nhất 1 tự động hóa/năm.",
+    "4": "Thiết kế quy trình số và prompt chuẩn cho bộ phận; đo giờ công tiết kiệm; đào tạo đồng nghiệp."
+   }
+  },
+  {
+   "code": "C4",
+   "name": "Phối hợp và giao tiếp",
+   "group": "CORE",
+   "definition": "Làm việc hiệu quả với đồng nghiệp, nhà thầu, khách hàng, cơ quan nhà nước; truyền đạt rõ ràng bằng văn bản và lời nói.",
+   "levels": {
+    "2": "Trao đổi thông tin đầy đủ, đúng người, đúng lúc; viết email, biên bản rõ ràng.",
+    "3": "Đàm phán, thuyết phục đối tác trong phạm vi được giao; xử lý mâu thuẫn trên tinh thần xây dựng.",
+    "4": "Xây dựng quan hệ chiến lược với đối tác, cơ quan nhà nước; đại diện Khối trong các cuộc đàm phán trọng yếu."
+   }
+  },
+  {
+   "code": "C5",
+   "name": "Học hỏi và thích ứng",
+   "group": "CORE",
+   "definition": "Chủ động cập nhật chuyên môn, pháp luật, công nghệ; thích ứng với thay đổi tổ chức và công cụ.",
+   "levels": {
+    "2": "Tham gia đầy đủ đào tạo; áp dụng cái mới khi được yêu cầu.",
+    "3": "Tự học, cập nhật văn bản pháp luật và công cụ mới của nghề; chia sẻ kiến thức trong bộ phận.",
+    "4": "Dẫn dắt áp dụng phương pháp, công cụ mới cho Khối; cố vấn cho người khác."
+   }
+  },
+  {
+   "code": "L1",
+   "name": "Tư duy chiến lược và kinh doanh",
+   "group": "LEAD",
+   "definition": "Hiểu mô hình lợi nhuận của chủ đầu tư; nhìn thấy cơ hội – rủi ro của danh mục; gắn quyết định hằng ngày với IRR, dòng tiền và tiến độ bán hàng.",
+   "levels": {
+    "2": "Hiểu các chỉ tiêu tài chính dự án và tác động của công việc mình đến chúng.",
+    "3": "Đề xuất phương án có phân tích chi phí – lợi ích; cân đối ngắn hạn và dài hạn trong bộ phận.",
+    "4": "Xây dựng chiến lược danh mục, định vị sản phẩm; quyết định đánh đổi ở cấp Khối."
+   }
+  },
+  {
+   "code": "L2",
+   "name": "Ra quyết định và quản trị rủi ro",
+   "group": "LEAD",
+   "definition": "Quyết định kịp thời trong phạm vi phân cấp trên cơ sở dữ liệu, pháp luật và rủi ro; chịu trách nhiệm về quyết định.",
+   "levels": {
+    "2": "Nhận diện rủi ro trong phạm vi công việc; leo thang đúng cấp.",
+    "3": "Quyết định độc lập trong ngưỡng được giao; duy trì sổ rủi ro bộ phận; không trì hoãn các quyết định khó.",
+    "4": "Thiết kế hệ thống phân cấp, ngưỡng và kiểm soát; ra quyết định trong điều kiện thông tin không đầy đủ."
+   }
+  },
+  {
+   "code": "L3",
+   "name": "Phát triển đội ngũ",
+   "group": "LEAD",
+   "definition": "Tuyển đúng người, giao việc rõ, phản hồi thường xuyên, đào tạo kế nhiệm; giữ chân nhân sự chủ chốt.",
+   "levels": {
+    "2": "Hướng dẫn người mới; phản hồi kịp thời.",
+    "3": "Đặt KPI, đánh giá công bằng; có kế hoạch phát triển cho từng nhân viên; có người dự phòng cho vị trí chủ chốt.",
+    "4": "Xây dựng văn hóa và cơ chế phát triển nhân tài cấp Khối; đào tạo được lớp quản lý kế cận."
+   }
+  },
+  {
+   "code": "L4",
+   "name": "Quản lý thay đổi và chuyển đổi số",
+   "group": "LEAD",
+   "definition": "Dẫn dắt áp dụng ERP – AI, chuẩn hóa quy trình, thuyết phục đội ngũ thay đổi cách làm.",
+   "levels": {
+    "2": "Tuân thủ quy trình mới; phản hồi vướng mắc có tính xây dựng.",
+    "3": "Chủ trì chuẩn hóa ít nhất 1 quy trình/năm trong bộ phận; đo kết quả trước – sau.",
+    "4": "Thiết kế lộ trình chuyển đổi cấp Khối; xử lý kháng cự; gắn thay đổi với KPI và lương thưởng."
+   }
+  }
+ ],
+ "positions": {
+  "HOME-BOD-01": {
+   "required": {
+    "C1": 5,
+    "C2": 5,
+    "C3": 4,
+    "C4": 5,
+    "C5": 4,
+    "L1": 5,
+    "L2": 5,
+    "L3": 4,
+    "L4": 5
+   },
+   "specialist": [
+    {
+     "name": "Pháp luật đất đai, đầu tư, kinh doanh BĐS, nhà ở, xây dựng",
+     "level": 4,
+     "evidence": "Nhận diện rủi ro pháp lý trọng yếu; quyết định đúng trên cơ sở tham mưu của Phòng Hành chính – Tổng hợp"
+    },
+    {
+     "name": "Đàm phán và ra quyết định theo ngưỡng",
+     "level": 5,
+     "evidence": "Chốt hợp đồng ≥ 20 tỷ đồng; phê duyệt đúng SLA ≤ 3 ngày làm việc; ủy quyền rõ cho 4 trưởng phòng"
+    },
+    {
+     "name": "Tài chính dự án và thẩm định đầu tư",
+     "level": 4,
+     "evidence": "Đọc, phản biện mô hình tài chính (IRR, NPV, độ nhạy); quyết định đánh đổi giá – tiến độ – dòng tiền"
+    },
+    {
+     "name": "Quản trị vòng đời dự án BĐS",
+     "level": 4,
+     "evidence": "Nắm toàn bộ chu trình pháp lý – thiết kế – thi công – bán hàng – bàn giao; phê duyệt kế hoạch tổng thể"
+    },
+    {
+     "name": "Quan hệ cơ quan nhà nước và đối tác",
+     "level": 5,
+     "evidence": "Làm việc trực tiếp với lãnh đạo sở ngành, địa phương, ngân hàng; giải quyết vướng mắc pháp lý cấp tỉnh"
+    }
+   ],
+   "grade": "N1",
+   "jd": {
+    "purpose": "Tối đa hóa hiệu quả đầu tư và dòng tiền của danh mục dự án với bộ máy 17 người; quyết định đúng và kịp thời các vấn đề trọng yếu, còn lại phân cấp.",
+    "duties": "Hoạch định chiến lược quỹ đất và danh mục dự án; thẩm định cơ hội đầu tư, trình Hội đồng quản trị.\nPhê duyệt kế hoạch dự án, ngân sách, giá bán, lựa chọn nhà thầu/đối tác theo phân cấp; ký hợp đồng, lệnh chi theo ngưỡng.\nĐiều hành Khối thông qua 4 trưởng phòng; làm việc với cơ quan nhà nước cấp tỉnh về các vấn đề trọng yếu.\nChủ trì họp điều hành tuần (45 phút, theo dashboard) và họp dự án tháng; ủy quyền Trưởng phòng QLDA điều phối tác nghiệp giữa các kỳ họp.\nQuyết định vấn đề pháp lý trọng yếu, đàm phán hợp đồng lớn, tranh chấp lớn trên cơ sở tham mưu của ADM-01.\nXây dựng đội ngũ, phê duyệt KPI, kế nhiệm cho 5 vị trí cấp L2.",
+    "kpis": "IRR danh mục ≥ kế hoạch; đúng mốc pháp lý then chốt; sai lệch ngân sách ≤ 5%; dòng tiền không âm ngoài kế hoạch; thời gian phê duyệt theo ngưỡng ≤ 3 ngày làm việc; tỷ lệ quy trình được tự động hóa.",
+    "requirements": "Tổng Giám đốc Tập đoàn theo bổ nhiệm của Hội đồng quản trị; am hiểu pháp luật đất đai, kinh doanh BĐS, xây dựng, nhà ở; tư duy tài chính dự án.",
+    "aiTools": "Trợ lý điều hành (tóm tắt báo cáo, chuẩn bị họp, dự thảo công văn); dashboard phê duyệt theo ngưỡng trên điện thoại; mô hình mô phỏng dòng tiền – kịch bản bán hàng."
+   }
+  },
+  "HOME-PMO-01": {
+   "required": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 4,
+    "C4": 4,
+    "C5": 4,
+    "L1": 4,
+    "L2": 4,
+    "L3": 4,
+    "L4": 4
+   },
+   "specialist": [
+    {
+     "name": "Quản lý dự án xây dựng (tiến độ – chi phí – chất lượng – rủi ro)",
+     "level": 4,
+     "evidence": "Lập và kiểm soát kế hoạch tổng thể; sai lệch tiến độ ≤ 5%, phát sinh ≤ 3%"
+    },
+    {
+     "name": "Đấu thầu và hợp đồng xây dựng",
+     "level": 4,
+     "evidence": "Chủ trì đấu thầu, đàm phán hợp đồng lớn; xử lý tranh chấp hợp đồng với nhà thầu"
+    },
+    {
+     "name": "Pháp lý dự án và trình tự đầu tư xây dựng",
+     "level": 3,
+     "evidence": "Nắm trình tự thủ tục; phối hợp PMO-02 lập lộ trình pháp lý"
+    },
+    {
+     "name": "Kỹ thuật thiết kế – thi công nhà ở, hạ tầng",
+     "level": 4,
+     "evidence": "Phản biện giải pháp thiết kế, biện pháp thi công; duyệt thay đổi kỹ thuật"
+    },
+    {
+     "name": "Quản trị nhà thầu và tư vấn",
+     "level": 4,
+     "evidence": "Đánh giá, lựa chọn, quản lý hiệu quả nhà thầu nội bộ và tư vấn ngoài"
+    }
+   ],
+   "grade": "N2",
+   "jd": {
+    "purpose": "Dự án đúng tiến độ, trong ngân sách, đạt chất lượng và đủ điều kiện bán hàng đúng kế hoạch.",
+    "duties": "Lập và kiểm soát kế hoạch tổng thể dự án (WBS, tiến độ, ngân sách, dòng tiền chi).\nĐiều phối 6 chuyên viên/kỹ sư và các đơn vị thuê ngoài (tư vấn thiết kế, nhà thầu, phòng thí nghiệm).\nChủ trì đấu thầu, đàm phán hợp đồng lớn; trình duyệt phát sinh vượt ngưỡng.\nQuản trị rủi ro dự án; báo cáo tuần cho Giám đốc Khối.\nKiêm Giám đốc dự án cho dự án trọng điểm; đầu mối điều phối tác nghiệp hằng ngày của Khối theo ủy quyền của Giám đốc Khối.",
+    "kpis": "Sai lệch tiến độ ≤ 5%; phát sinh ≤ 3% giá trị hợp đồng; 0 sự cố an toàn nghiêm trọng; hồ sơ nghiệm thu đúng hạn.",
+    "requirements": "Kỹ sư xây dựng/kiến trúc; ≥ 8 năm, ≥ 3 năm quản lý dự án phía chủ đầu tư; chứng chỉ QLDA hạng II trở lên.",
+    "aiTools": "Phần mềm quản lý dự án có AI cảnh báo trượt tiến độ; trợ lý soạn biên bản, công văn; phân tích so sánh hồ sơ thầu."
+   }
+  },
+  "HOME-PMO-02": {
+   "required": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 4,
+    "C4": 4,
+    "C5": 4,
+    "L1": 3,
+    "L2": 3,
+    "L3": 0,
+    "L4": 2
+   },
+   "specialist": [
+    {
+     "name": "Thủ tục đầu tư, quy hoạch, đất đai",
+     "level": 4,
+     "evidence": "Tự lập lộ trình và hồ sơ: chủ trương đầu tư, quy hoạch 1/500, giao đất, GPXD, điều kiện bán hàng, sổ đỏ"
+    },
+    {
+     "name": "Thẩm định đầu tư và mô hình tài chính dự án",
+     "level": 3,
+     "evidence": "Lập nghiên cứu khả thi, mô hình dòng tiền – IRR – độ nhạy; sai số giả định ≤ 10% so với thực tế"
+    },
+    {
+     "name": "Pháp luật đất đai, nhà ở, kinh doanh BĐS; phân tích thị trường – quy hoạch",
+     "level": 4,
+     "evidence": "Cập nhật và áp dụng đúng văn bản mới; nhận diện rủi ro pháp lý quỹ đất; sàng lọc quỹ đất theo quy hoạch"
+    },
+    {
+     "name": "Làm việc với cơ quan nhà nước và giải phóng mặt bằng",
+     "level": 3,
+     "evidence": "Theo dõi, giải trình hồ sơ tại sở ngành; phối hợp địa phương về GPMB"
+    },
+    {
+     "name": "Soạn thảo văn bản hành chính – pháp lý",
+     "level": 4,
+     "evidence": "Công văn, tờ trình, giải trình đúng thể thức, chặt chẽ"
+    }
+   ],
+   "grade": "N3",
+   "jd": {
+    "purpose": "Có quỹ dự án mới đủ điều kiện và hiệu quả; mỗi dự án đạt từng mốc pháp lý đúng hạn, không rủi ro tuân thủ.",
+    "duties": "Tìm kiếm, sàng lọc quỹ đất và cơ hội hợp tác đầu tư; thẩm định sơ bộ pháp lý – quy hoạch – thị trường; lập nghiên cứu khả thi, mô hình tài chính (tổng mức đầu tư, dòng tiền, IRR, độ nhạy); chuẩn bị hồ sơ trình chủ trương đầu tư.\nLập lộ trình pháp lý dự án (chủ trương đầu tư, quy hoạch, giao đất, định giá đất, GPXD, điều kiện bán hàng, sổ đỏ).\nSoạn và nộp hồ sơ; theo dõi, làm việc với sở ngành, địa phương; phối hợp giải phóng mặt bằng.\nPhối hợp Pháp chế (ADM-02) về điều kiện bán hàng, bảo lãnh và các vấn đề pháp lý liên quan dự án; cập nhật thay đổi pháp luật ảnh hưởng dự án.\nQuản lý kho hồ sơ pháp lý dự án số hóa.",
+    "kpis": "Số cơ hội đầu tư đủ điều kiện trình/năm; độ chính xác mô hình tài chính; tỷ lệ mốc pháp lý đúng hạn; số lần hồ sơ bị trả lại; thời gian cấp sổ cho khách hàng.",
+    "requirements": "Cử nhân luật/quản lý đất đai/kinh tế xây dựng; ≥ 5 năm pháp lý dự án hoặc phát triển dự án BĐS tại Bắc Ninh và vùng lân cận; thành thạo mô hình tài chính Excel.",
+    "aiTools": "Trợ lý tra cứu văn bản pháp luật, checklist hồ sơ theo thủ tục, dự thảo công văn, nhắc hạn; AI tổng hợp dữ liệu thị trường – quy hoạch, mô phỏng độ nhạy."
+   }
+  },
+  "HOME-PMO-03": {
+   "required": {
+    "C1": 3,
+    "C2": 3,
+    "C3": 4,
+    "C4": 3,
+    "C5": 3,
+    "L1": 2,
+    "L2": 3,
+    "L3": 0,
+    "L4": 3
+   },
+   "specialist": [
+    {
+     "name": "Quản lý thiết kế và hồ sơ kỹ thuật (kiến trúc, kết cấu, M&E)",
+     "level": 4,
+     "evidence": "Lập đầu bài, rà soát hồ sơ các bước, phát hiện lỗi thiết kế trước thi công"
+    },
+    {
+     "name": "Tối ưu thiết kế (value engineering)",
+     "level": 3,
+     "evidence": "Đề xuất phương án tiết kiệm ≥ 3% chi phí xây dựng mà không giảm chất lượng"
+    },
+    {
+     "name": "BIM/CAD và quản lý phiên bản hồ sơ",
+     "level": 4,
+     "evidence": "Thành thạo Revit/AutoCAD; kiểm tra xung đột trên mô hình"
+    },
+    {
+     "name": "Quy chuẩn, tiêu chuẩn xây dựng và PCCC",
+     "level": 3,
+     "evidence": "Áp dụng đúng QCVN, TCVN; làm việc với thẩm duyệt PCCC"
+    }
+   ],
+   "grade": "N3",
+   "jd": {
+    "purpose": "Sản phẩm thiết kế đúng đầu bài, tối ưu chi phí, đủ điều kiện thi công và bàn giao.",
+    "duties": "Lập đầu bài thiết kế; lựa chọn, quản lý tư vấn thiết kế và thẩm tra.\nRà soát hồ sơ thiết kế các bước; tổ chức tối ưu thiết kế (value engineering).\nXử lý thay đổi thiết kế, phê duyệt vật liệu, shop drawing.\nQuản lý chất lượng, hồ sơ hoàn công, bàn giao và bảo hành.",
+    "kpis": "Số lỗi thiết kế phát sinh ở hiện trường; tiết kiệm từ tối ưu thiết kế; thời gian xử lý yêu cầu kỹ thuật ≤ 3 ngày.",
+    "requirements": "Kỹ sư/kiến trúc sư; ≥ 5 năm; thành thạo BIM/CAD.",
+    "aiTools": "Kiểm tra xung đột thiết kế trên mô hình BIM; AI tóm tắt, so sánh phiên bản hồ sơ; quản lý lỗi bàn giao bằng ứng dụng di động."
+   }
+  },
+  "HOME-PMO-04": {
+   "required": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 4,
+    "C4": 3,
+    "C5": 3,
+    "L1": 3,
+    "L2": 3,
+    "L3": 0,
+    "L4": 3
+   },
+   "specialist": [
+    {
+     "name": "Dự toán, định mức, đơn giá xây dựng",
+     "level": 4,
+     "evidence": "Lập tổng mức đầu tư, dự toán, giá gói thầu đúng quy định và sát thị trường"
+    },
+    {
+     "name": "Đấu thầu, hợp đồng xây dựng (FIDIC/VN)",
+     "level": 4,
+     "evidence": "Soạn hồ sơ mời thầu, phân tích so sánh, soạn thảo điều khoản hợp đồng"
+    },
+    {
+     "name": "Kiểm soát khối lượng, phát sinh, thanh quyết toán",
+     "level": 4,
+     "evidence": "Kiểm tra hồ sơ thanh toán trong 5 ngày; không bỏ sót phát sinh vượt hợp đồng"
+    },
+    {
+     "name": "Bóc tách khối lượng từ BIM và Excel nâng cao",
+     "level": 3,
+     "evidence": "Sử dụng công cụ bóc tách tự động; đối chiếu với dự toán"
+    },
+    {
+     "name": "Kế hoạch tổng thể và kiểm soát tiến độ danh mục",
+     "level": 3,
+     "evidence": "Lập master plan; theo dõi và cảnh báo sớm cho Trưởng phòng"
+    }
+   ],
+   "grade": "N3",
+   "jd": {
+    "purpose": "Kiểm soát tổng mức đầu tư và chi phí xây dựng trong ngân sách được duyệt.",
+    "duties": "Lập tổng mức đầu tư, dự toán, giá gói thầu; quản lý ngân sách dự án.\nTổ chức đấu thầu/chào giá, phân tích so sánh, soạn thảo hợp đồng.\nKiểm soát khối lượng, phát sinh, điều chỉnh giá; kiểm tra hồ sơ thanh toán trước khi chuyển Kế toán.\nQuyết toán hợp đồng, quyết toán dự án; cập nhật giá vốn từng sản phẩm.\nXây dựng kế hoạch tổng thể danh mục; theo dõi tiến độ tổng thể các dự án, cảnh báo sớm cho Trưởng phòng; chuẩn bị báo cáo dự án tháng.",
+    "kpis": "Chi phí thực tế/ngân sách ≤ 100%; thời gian xử lý hồ sơ thanh toán ≤ 7 ngày; tiết kiệm qua đấu thầu; báo cáo tiến độ đúng hạn 100%.",
+    "requirements": "Kỹ sư kinh tế xây dựng; ≥ 5 năm QS phía chủ đầu tư hoặc tổng thầu; thành thạo dự toán và Excel nâng cao.",
+    "aiTools": "Bóc tách khối lượng từ BIM; AI so sánh giá thị trường, đọc và đối chiếu hồ sơ thanh toán với hợp đồng; app mua hàng CTG-PROCURE."
+   }
+  },
+  "HOME-PMO-05": {
+   "required": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 3,
+    "C4": 3,
+    "C5": 3,
+    "L1": 2,
+    "L2": 3,
+    "L3": 2,
+    "L4": 2
+   },
+   "specialist": [
+    {
+     "name": "Giám sát thi công xây dựng và hạ tầng",
+     "level": 4,
+     "evidence": "Ký nhật ký, nghiệm thu công việc đúng quy định; phát hiện sai khác thiết kế tại hiện trường"
+    },
+    {
+     "name": "An toàn lao động, môi trường công trường",
+     "level": 4,
+     "evidence": "Lập và kiểm tra biện pháp an toàn; 0 tai nạn"
+    },
+    {
+     "name": "Tổ chức thí nghiệm, kiểm định, nghiệm thu giai đoạn",
+     "level": 3,
+     "evidence": "Lấy mẫu, theo dõi kết quả LAS; lập hồ sơ nghiệm thu đầy đủ"
+    },
+    {
+     "name": "Điều phối nhà thầu và tiến độ hiện trường",
+     "level": 4,
+     "evidence": "Điều phối 3–5 nhà thầu đồng thời; họp tiến độ tuần hiệu quả"
+    }
+   ],
+   "grade": "N3",
+   "jd": {
+    "purpose": "Hiện trường thi công đúng tiến độ, an toàn, đúng thiết kế; dữ liệu hiện trường cập nhật hàng ngày.",
+    "duties": "Trực tiếp giám sát thi công với tư cách chủ đầu tư (ký nhật ký, biên bản nghiệm thu công việc); điều phối nhà thầu và đơn vị hạ tầng kỹ thuật.\nTổ chức kiểm định – thí nghiệm vật liệu, kết cấu (thuê phòng LAS, QLDA chủ trì); kiểm tra tiến độ, chất lượng, an toàn, môi trường; nghiệm thu giai đoạn.\nGhi nhật ký hiện trường số (ảnh, video, flycam) làm đầu vào cho dashboard.\nPhối hợp bàn giao sản phẩm cho khách hàng, xử lý bảo hành.",
+    "kpis": "Tỷ lệ công việc đúng tiến độ tuần; số lỗi chất lượng tái diễn; 0 tai nạn lao động; nhật ký cập nhật 100% ngày làm việc.",
+    "requirements": "Kỹ sư xây dựng; ≥ 5 năm hiện trường; bắt buộc có chứng chỉ hành nghề giám sát hạng II trở lên; sẵn sàng di chuyển giữa các dự án.",
+    "aiTools": "Ứng dụng nhật ký hiện trường nhận dạng ảnh tiến độ; AI so sánh ảnh thực tế với kế hoạch, tổng hợp báo cáo ngày tự động."
+   }
+  },
+  "HOME-PMO-06": {
+   "required": {
+    "C1": 4,
+    "C2": 3,
+    "C3": 3,
+    "C4": 3,
+    "C5": 3,
+    "L1": 2,
+    "L2": 3,
+    "L3": 0,
+    "L4": 2
+   },
+   "specialist": [
+    {
+     "name": "Giám sát thi công xây dựng",
+     "level": 3,
+     "evidence": "Giám sát độc lập 1 công trường; ký nhật ký, nghiệm thu công việc"
+    },
+    {
+     "name": "An toàn lao động, môi trường công trường",
+     "level": 3,
+     "evidence": "Kiểm tra hằng ngày; dừng thi công khi mất an toàn"
+    },
+    {
+     "name": "Hồ sơ chất lượng, hoàn công, bảo hành",
+     "level": 3,
+     "evidence": "Hồ sơ nghiệm thu hoàn thành trong 5 ngày sau mỗi giai đoạn"
+    },
+    {
+     "name": "Nhật ký hiện trường số và ứng dụng AI",
+     "level": 3,
+     "evidence": "Cập nhật 100% ngày làm việc; dùng AI lập biên bản từ mẫu"
+    }
+   ],
+   "grade": "N4",
+   "jd": {
+    "purpose": "Công trường thứ hai được giám sát thường trực đúng pháp luật; hồ sơ chất lượng – hoàn công đầy đủ, kịp thời.",
+    "duties": "Giám sát thi công thường trực tại công trường được phân công với tư cách chủ đầu tư; ký nhật ký, biên bản nghiệm thu công việc, vật liệu đầu vào.\nKiểm tra biện pháp thi công, an toàn lao động, vệ sinh môi trường; phối hợp phòng LAS lấy mẫu thí nghiệm.\nLập và quản lý hồ sơ chất lượng, hồ sơ hoàn công theo giai đoạn; nhật ký hiện trường số hàng ngày.\nTiếp nhận, xử lý bảo hành và lỗi bàn giao sau khi khách hàng nhận nhà.",
+    "kpis": "Nhật ký cập nhật 100% ngày làm việc; hồ sơ nghiệm thu hoàn thành trong 5 ngày sau mỗi giai đoạn; 0 tai nạn lao động; số lỗi bàn giao/sản phẩm.",
+    "requirements": "Kỹ sư xây dựng; ≥ 4 năm hiện trường; bắt buộc có chứng chỉ hành nghề giám sát hạng II trở lên.",
+    "aiTools": "Ứng dụng nhật ký hiện trường nhận dạng ảnh; AI lập biên bản nghiệm thu từ mẫu, kiểm tra tính đầy đủ hồ sơ hoàn công."
+   }
+  },
+  "HOME-PMO-07": {
+   "required": {
+    "C1": 3,
+    "C2": 3,
+    "C3": 3,
+    "C4": 3,
+    "C5": 3,
+    "L1": 2,
+    "L2": 3,
+    "L3": 0,
+    "L4": 2
+   },
+   "specialist": [
+    {
+     "name": "Thiết kế – thi công hạ tầng khu đô thị (san nền, giao thông, cấp thoát nước)",
+     "level": 3,
+     "evidence": "Rà soát hồ sơ hạ tầng; giám sát thi công hạ tầng đúng thiết kế"
+    },
+    {
+     "name": "Điện, chiếu sáng, viễn thông và đấu nối",
+     "level": 3,
+     "evidence": "Làm việc với điện lực, viễn thông; hoàn thành thỏa thuận đấu nối đúng hạn"
+    },
+    {
+     "name": "Nghiệm thu, bàn giao hạ tầng cho địa phương/đơn vị vận hành",
+     "level": 3,
+     "evidence": "Hồ sơ hoàn công hạ tầng đầy đủ; bàn giao không bị trả lại"
+    },
+    {
+     "name": "Phối hợp QS kiểm soát khối lượng hạ tầng",
+     "level": 3,
+     "evidence": "Xác nhận khối lượng hạ tầng chính xác"
+    }
+   ],
+   "grade": "N4",
+   "jd": {
+    "purpose": "Hạ tầng kỹ thuật dự án hoàn thành đúng tiến độ, đấu nối đầy đủ, đủ điều kiện nghiệm thu bàn giao và cấp phép bán hàng.",
+    "duties": "Quản lý thiết kế và thi công hạ tầng kỹ thuật: san nền, giao thông, cấp thoát nước, điện, chiếu sáng, viễn thông, cây xanh.\nLàm việc với điện lực, cấp nước, viễn thông, địa phương về thỏa thuận đấu nối, nghiệm thu hạ tầng ngoài ranh.\nGiám sát chất lượng, khối lượng hạng mục hạ tầng và M&E; phối hợp QS kiểm soát phát sinh.\nTổ chức nghiệm thu, bàn giao hạ tầng cho đơn vị vận hành hoặc chính quyền; hồ sơ hoàn công hạ tầng.",
+    "kpis": "Hạ tầng đúng tiến độ phục vụ điều kiện bán hàng; thỏa thuận đấu nối ký đúng hạn; 0 lỗi hạ tầng trọng yếu sau bàn giao.",
+    "requirements": "Kỹ sư hạ tầng/cấp thoát nước/điện; ≥ 5 năm hạ tầng khu đô thị; chứng chỉ hành nghề giám sát hoặc thiết kế hạ tầng.",
+    "aiTools": "AI kiểm tra xung đột tuyến hạ tầng trên bản vẽ, theo dõi hồ sơ đấu nối, tổng hợp nhật ký thi công hạ tầng."
+   }
+  },
+  "HOME-FIN-01": {
+   "required": {
+    "C1": 5,
+    "C2": 4,
+    "C3": 4,
+    "C4": 4,
+    "C5": 4,
+    "L1": 4,
+    "L2": 4,
+    "L3": 3,
+    "L4": 4
+   },
+   "specialist": [
+    {
+     "name": "Kế toán doanh nghiệp BĐS và thuế",
+     "level": 5,
+     "evidence": "Doanh thu theo tiến độ, giá vốn dự án, thuế GTGT – TNDN – TNCN đặc thù BĐS; 0 phạt thuế"
+    },
+    {
+     "name": "Quản trị dòng tiền và tài chính dự án",
+     "level": 4,
+     "evidence": "Dự báo 90 ngày chính xác ≥ 90%; cơ cấu vốn, hồ sơ vay, bảo lãnh"
+    },
+    {
+     "name": "Kiểm soát nội bộ tài chính (tuyến 2)",
+     "level": 4,
+     "evidence": "Thiết kế luồng lập – kiểm – duyệt – ký; phát hiện sai sót trước khi chi"
+    },
+    {
+     "name": "Phần mềm kế toán/ERP và AI đọc chứng từ",
+     "level": 4,
+     "evidence": "Chủ nghiệp vụ phân hệ Tài chính kế toán; khóa sổ tháng ≤ 5 ngày"
+    }
+   ],
+   "grade": "N2",
+   "jd": {
+    "purpose": "Sổ sách đúng pháp luật; dòng tiền dự án được dự báo và bảo đảm.",
+    "duties": "Chịu trách nhiệm Kế toán trưởng theo luật; báo cáo tài chính, thuế, kiểm toán.\nLập kế hoạch tài chính và dòng tiền dự án; cơ cấu vốn, hồ sơ vay, bảo lãnh, giải ngân.\nKiểm soát chi (tuyến 2): phê duyệt sơ bộ hồ sơ thanh toán, đối chiếu ngân sách.\nPhân tích hiệu quả tài chính dự án (giá vốn, biên lợi nhuận, IRR thực tế).\nCung cấp dữ liệu tài chính cho dashboard và báo cáo hợp nhất Tập đoàn.",
+    "kpis": "Báo cáo đúng hạn 100%; 0 phạt thuế; độ chính xác dự báo dòng tiền 90 ngày ≥ 90%; chi phí vốn bình quân.",
+    "requirements": "Chứng chỉ Kế toán trưởng; ≥ 7 năm, ≥ 3 năm trong doanh nghiệp BĐS; hiểu kế toán dự án và doanh thu theo tiến độ.",
+    "aiTools": "Phần mềm kế toán có AI đọc hóa đơn; mô hình dự báo dòng tiền; trợ lý soạn thuyết minh, hồ sơ vay."
+   }
+  },
+  "HOME-FIN-02": {
+   "required": {
+    "C1": 5,
+    "C2": 4,
+    "C3": 4,
+    "C4": 3,
+    "C5": 3,
+    "L1": 2,
+    "L2": 3,
+    "L3": 0,
+    "L4": 2
+   },
+   "specialist": [
+    {
+     "name": "Kế toán tổng hợp, thuế, hóa đơn điện tử, báo cáo tài chính",
+     "level": 3,
+     "evidence": "Hạch toán đúng, đủ; kê khai đúng hạn 100%; BCTC không sai sót trọng yếu"
+    },
+    {
+     "name": "Kế toán thanh toán, tạm ứng, ngân hàng",
+     "level": 3,
+     "evidence": "Lệnh chi đúng hồ sơ; đối soát ngân hàng tự động khớp 100% hằng ngày"
+    },
+    {
+     "name": "Quản lý công nợ khách hàng và nhà thầu; kiểm tra hồ sơ thanh toán",
+     "level": 3,
+     "evidence": "Thu đúng hạn ≥ 95%; phát hiện thiếu chứng từ, sai khối lượng so với QS xác nhận"
+    },
+    {
+     "name": "Kế toán giá vốn, quyết toán dự án; hồ sơ kiểm toán, bảo lãnh, giải ngân",
+     "level": 3,
+     "evidence": "Phân bổ chi phí theo sản phẩm; hồ sơ sẵn sàng trong 3 ngày"
+    }
+   ],
+   "grade": "N4",
+   "jd": {
+    "purpose": "Hạch toán đầy đủ, kịp thời; mọi khoản chi đúng hồ sơ, đúng hạn; công nợ khách hàng và nhà thầu được theo dõi, thu – trả đúng cam kết.",
+    "duties": "Hạch toán toàn bộ nghiệp vụ; kê khai thuế; hóa đơn điện tử; báo cáo tài chính định kỳ; kế toán giá vốn và quyết toán dự án.\nTiếp nhận, kiểm tra hồ sơ thanh toán nhà thầu/nhà cung cấp sau khi QS xác nhận; lập lệnh chi trình FIN-01 duyệt, Giám đốc Khối ký; theo dõi tạm ứng, hoàn ứng; đối soát ngân hàng hàng ngày.\nTheo dõi công nợ khách hàng mua nhà theo tiến độ; phối hợp Kinh doanh nhắc thu; xác nhận công nợ định kỳ; quản lý bảo lãnh, hồ sơ giải ngân vay.\nQuản lý chứng từ, lưu trữ số; chuẩn bị hồ sơ kiểm toán, thanh tra; đối chiếu với kế toán Tập đoàn hằng quý.",
+    "kpis": "Thời gian khóa sổ tháng ≤ 5 ngày; báo cáo thuế đúng hạn 100%; thời gian xử lý hồ sơ thanh toán ≤ 5 ngày; 0 sai sót chi; tỷ lệ thu đúng hạn từ khách hàng ≥ 95%; đối soát ngân hàng khớp 100%.",
+    "requirements": "Cử nhân kế toán; ≥ 5 năm, có kinh nghiệm cả kế toán tổng hợp và thanh toán, ưu tiên doanh nghiệp xây dựng – BĐS; thành thạo phần mềm kế toán.",
+    "aiTools": "Tự động nhập liệu hóa đơn – chứng từ, hạch toán gợi ý; đối soát ngân hàng tự động; nhắc hạn công nợ qua Zalo/SMS; AI kiểm tra tính đầy đủ hồ sơ thanh toán trước khi trình duyệt."
+   }
+  },
+  "HOME-ADM-01": {
+   "required": {
+    "C1": 5,
+    "C2": 4,
+    "C3": 4,
+    "C4": 4,
+    "C5": 4,
+    "L1": 3,
+    "L2": 4,
+    "L3": 4,
+    "L4": 4
+   },
+   "specialist": [
+    {
+     "name": "Pháp luật hợp đồng, đất đai, nhà ở, kinh doanh BĐS, xây dựng",
+     "level": 4,
+     "evidence": "Kết luận pháp lý cho hợp đồng, giao dịch theo ngưỡng; tham gia đàm phán hợp đồng lớn; chỉ đạo xử lý tranh chấp"
+    },
+    {
+     "name": "Pháp luật lao động, BHXH, thuế TNCN",
+     "level": 4,
+     "evidence": "0 vi phạm lao động; xử lý đúng quan hệ lao động phức tạp"
+    },
+    {
+     "name": "Thiết kế tổ chức, định biên, khung năng lực, lương 3P",
+     "level": 4,
+     "evidence": "Vận hành và hiệu chỉnh hệ thống này hằng năm"
+    },
+    {
+     "name": "Tuyển dụng và phát triển nhân tài",
+     "level": 4,
+     "evidence": "Tuyển ≤ 45 ngày; kế nhiệm cho 5 vị trí L2"
+    },
+    {
+     "name": "Quản trị hành chính và nhà cung cấp dịch vụ",
+     "level": 3,
+     "evidence": "Chi phí hành chính/người giảm hằng năm; dịch vụ đạt SLA"
+    },
+    {
+     "name": "Dẫn dắt chuyển đổi số nhân sự – hành chính",
+     "level": 3,
+     "evidence": "Số hóa 100% hồ sơ; quy trình HR trên ERP"
+    }
+   ],
+   "grade": "N2",
+   "jd": {
+    "purpose": "An toàn pháp lý cho mọi hợp đồng và giao dịch của Khối; đúng người – đúng việc – đúng lúc với biên chế 17; bộ máy tuân thủ pháp luật và quy chế Tập đoàn; Giám đốc Khối kiêm nhiệm được tham mưu đầy đủ, kịp thời.",
+    "duties": "Phụ trách pháp chế: phê duyệt mẫu hợp đồng, rà soát pháp lý giao dịch trọng yếu trước khi trình Giám đốc Khối, tham gia đàm phán hợp đồng lớn, chỉ đạo xử lý tranh chấp – khiếu nại, đề xuất thuê luật sư ngoài.\nHoạch định nhân sự, tuyển dụng, đào tạo, kế nhiệm; quản lý KPI/BSC cấp Khối; lương – thưởng – BHXH – hợp đồng lao động; quy chế nội bộ.\nPhụ trách chung hành chính, văn thư, tài sản; thư ký Ban Giám đốc Khối: chuẩn bị họp điều hành tuần, theo dõi kết luận, tổng hợp báo cáo trình Giám đốc Khối.\nPhụ trách IT – dữ liệu; trình Giám đốc Khối lộ trình số hóa – AI hàng năm; chủ trì ban hành và rà soát hệ thống văn bản quản trị của Khối.",
+    "kpis": "100% hợp đồng theo ngưỡng được rà soát trước khi ký; 0 tranh chấp gây thiệt hại trọng yếu; thời gian tuyển ≤ 45 ngày; nghỉ việc ngoài kế hoạch ≤ 10%/năm; 0 vi phạm lao động; kết luận họp điều hành được theo dõi 100%.",
+    "requirements": "Cử nhân luật (ưu tiên thạc sĩ luật/QTNL); ≥ 8 năm, trong đó ≥ 4 năm pháp chế doanh nghiệp BĐS/xây dựng và ≥ 2 năm quản lý; hiểu luật lao động, BHXH; ưu tiên có thẻ luật sư.",
+    "aiTools": "Trợ lý pháp chế rà soát hợp đồng theo checklist, tra cứu pháp luật; sàng lọc hồ sơ ứng viên, soạn JD/quy chế; AI ghi biên bản và theo dõi kết luận họp."
+   }
+  },
+  "HOME-ADM-02": {
+   "required": {
+    "C1": 5,
+    "C2": 3,
+    "C3": 3,
+    "C4": 4,
+    "C5": 4,
+    "L1": 2,
+    "L2": 3,
+    "L3": 0,
+    "L4": 2
+   },
+   "specialist": [
+    {
+     "name": "Pháp luật hợp đồng, dân sự, doanh nghiệp",
+     "level": 4,
+     "evidence": "Rà soát ≤ 3 ngày; phát hiện điều khoản bất lợi; soạn mẫu hợp đồng"
+    },
+    {
+     "name": "Pháp luật đất đai, nhà ở, kinh doanh BĐS, xây dựng",
+     "level": 3,
+     "evidence": "Tư vấn đúng cho QLDA và Kinh doanh; cập nhật văn bản mới"
+    },
+    {
+     "name": "Xử lý tranh chấp, khiếu nại và làm việc với luật sư, tòa án",
+     "level": 3,
+     "evidence": "Chuẩn bị hồ sơ đầy đủ; giảm số vụ phải kiện tụng"
+    },
+    {
+     "name": "Tuân thủ doanh nghiệp và lưu trữ pháp lý",
+     "level": 3,
+     "evidence": "Giấy phép, hồ sơ pháp lý doanh nghiệp đầy đủ, đúng hạn"
+    }
+   ],
+   "grade": "N3",
+   "jd": {
+    "purpose": "Không hợp đồng, giao dịch nào của Khối ký mà chưa qua rà soát pháp lý; tranh chấp được xử lý sớm, chi phí thấp.",
+    "duties": "Xây dựng và cập nhật bộ mẫu hợp đồng; rà soát, góp ý pháp lý các hợp đồng, phụ lục, văn bản thỏa thuận trước khi trình ký.\nTư vấn pháp lý cho các phòng: điều kiện bán hàng, hợp đồng mua bán nhà ở, bảo lãnh, đấu thầu, lao động, thuế.\nTiếp nhận và xử lý tranh chấp, khiếu nại của khách hàng, đối tác; chuẩn bị hồ sơ, phối hợp luật sư ngoài khi tranh tụng.\nTheo dõi, cập nhật văn bản pháp luật; đào tạo tuân thủ nội bộ; lưu trữ hồ sơ pháp lý doanh nghiệp, giấy phép, con dấu pháp lý; phối hợp PMO-02 về pháp lý dự án.",
+    "kpis": "100% hợp đồng theo ngưỡng được rà soát trước khi ký; thời gian rà soát ≤ 3 ngày; số tranh chấp phát sinh thành kiện tụng; chi phí pháp lý ngoài.",
+    "requirements": "Cử nhân luật; ≥ 4 năm pháp chế doanh nghiệp BĐS/xây dựng; ưu tiên có thẻ luật sư hoặc kinh nghiệm hành nghề.",
+    "aiTools": "Trợ lý pháp chế rà soát hợp đồng theo checklist, so sánh với mẫu chuẩn, tra cứu văn bản pháp luật, tóm tắt hồ sơ tranh chấp."
+   }
+  },
+  "HOME-ADM-03": {
+   "required": {
+    "C1": 3,
+    "C2": 3,
+    "C3": 3,
+    "C4": 3,
+    "C5": 3,
+    "L1": 1,
+    "L2": 2,
+    "L3": 0,
+    "L4": 2
+   },
+   "specialist": [
+    {
+     "name": "Nghiệp vụ nhân sự: tuyển dụng, hợp đồng lao động, chấm công, lương, BHXH",
+     "level": 3,
+     "evidence": "Lương – BHXH đúng hạn 100%, không sai sót; hồ sơ nhân viên đầy đủ"
+    },
+    {
+     "name": "Văn thư – lưu trữ, thể thức văn bản",
+     "level": 3,
+     "evidence": "Văn bản đúng thể thức; tìm hồ sơ ≤ 1 phút trên hệ thống"
+    },
+    {
+     "name": "Hành chính văn phòng, lễ tân, sự kiện",
+     "level": 3,
+     "evidence": "Tổ chức họp, tiếp khách chuyên nghiệp"
+    },
+    {
+     "name": "Mua sắm hành chính, quản lý tài sản",
+     "level": 2,
+     "evidence": "Theo quy trình CTG-PROCURE; kiểm kê đúng hạn"
+    }
+   ],
+   "grade": "N4",
+   "jd": {
+    "purpose": "Văn phòng vận hành trơn tru; thủ tục nhân sự đúng hạn, đúng luật; hồ sơ – văn bản được lưu trữ số, tìm thấy trong 1 phút.",
+    "duties": "Nhân sự: tuyển dụng theo kế hoạch, hợp đồng lao động, chấm công, tính lương – BHXH, hồ sơ nhân viên, đào tạo hội nhập.\nVăn thư – lưu trữ (công văn đi/đến, hồ sơ pháp lý, hợp đồng), con dấu, lệnh điều xe.\nLễ tân, tiếp khách, tổ chức họp, sự kiện nội bộ; thư ký họp theo phân công của Trưởng phòng.\nMua sắm hành chính, quản lý tài sản, văn phòng phẩm, đối tác dịch vụ (bảo vệ, vệ sinh, xe).",
+    "kpis": "Lương – BHXH đúng hạn 100%; thời gian tìm hồ sơ; tỷ lệ văn bản số hóa 100%; đánh giá nội bộ về dịch vụ hành chính.",
+    "requirements": "Cử nhân QTNL/hành chính; ≥ 3 năm hành chính – nhân sự; cẩn thận, thành thạo công cụ văn phòng số.",
+    "aiTools": "Tính lương tự động; chatbot hỏi đáp nội quy; AI ghi biên bản họp, phân loại và tóm tắt công văn đến, tìm kiếm hồ sơ bằng ngôn ngữ tự nhiên."
+   }
+  },
+  "HOME-ADM-04": {
+   "required": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 5,
+    "C4": 3,
+    "C5": 5,
+    "L1": 3,
+    "L2": 3,
+    "L3": 2,
+    "L4": 5
+   },
+   "specialist": [
+    {
+     "name": "Quản trị hệ thống ERP, phân quyền, bảo mật, sao lưu",
+     "level": 4,
+     "evidence": "Hệ thống hoạt động ≥ 99%; phân quyền đúng 17 mã vị trí; 0 sự cố mất dữ liệu"
+    },
+    {
+     "name": "Dữ liệu và dashboard (SQL, Power BI)",
+     "level": 4,
+     "evidence": "Kho dữ liệu Khối; dashboard tự động hàng ngày"
+    },
+    {
+     "name": "Thiết kế và triển khai trợ lý AI, tự động hóa luồng (API, n8n/Make)",
+     "level": 4,
+     "evidence": "≥ 2 quy trình AI/phòng/năm; đo giờ công tiết kiệm"
+    },
+    {
+     "name": "Quản lý dự án phần mềm và nhà cung cấp",
+     "level": 3,
+     "evidence": "Chủ sở hữu hệ thống; làm việc với IT Tập đoàn và nhà cung cấp"
+    }
+   ],
+   "grade": "N3",
+   "jd": {
+    "purpose": "Mọi dữ liệu của Khối tập trung, đúng, an toàn; mỗi phòng có ít nhất 2 quy trình được AI tự động hóa trong năm đầu.",
+    "duties": "Quản trị ERP, phần mềm dự án, CRM, kế toán; phân quyền theo mã nhân sự; bảo mật, sao lưu.\nXây kho dữ liệu Khối và dashboard điều hành (tiến độ – chi phí – dòng tiền – bán hàng).\nThiết kế, triển khai trợ lý AI theo nghiệp vụ; đào tạo người dùng; đo lường giờ công tiết kiệm.\nHỗ trợ kỹ thuật nội bộ; làm đầu mối với IT Tập đoàn và nhà cung cấp.",
+    "kpis": "Thời gian hệ thống hoạt động ≥ 99%; dashboard cập nhật tự động hàng ngày; số quy trình tự động hóa; giờ công tiết kiệm/tháng.",
+    "requirements": "Cử nhân CNTT/dữ liệu; ≥ 3 năm; biết SQL, Power BI hoặc tương đương, làm việc được với API và công cụ AI tạo sinh.",
+    "aiTools": "Nền tảng AI tạo sinh bản quyền doanh nghiệp, công cụ tự động hóa luồng (n8n/Make), Power BI."
+   }
+  },
+  "HOME-SAL-01": {
+   "required": {
+    "C1": 4,
+    "C2": 5,
+    "C3": 4,
+    "C4": 5,
+    "C5": 4,
+    "L1": 4,
+    "L2": 4,
+    "L3": 4,
+    "L4": 3
+   },
+   "specialist": [
+    {
+     "name": "Chiến lược sản phẩm, giá và chính sách bán hàng BĐS",
+     "level": 4,
+     "evidence": "Đề xuất giá, chính sách, tiến độ ra hàng; đạt doanh số – thu tiền kế hoạch"
+    },
+    {
+     "name": "Quản lý kênh phân phối (sàn, đại lý) và đàm phán hoa hồng",
+     "level": 4,
+     "evidence": "Mạng lưới ≥ 5 sàn; chi phí bán hàng ≤ ngân sách"
+    },
+    {
+     "name": "Pháp lý giao dịch BĐS (giữ chỗ, cọc, HĐMB, bảo lãnh)",
+     "level": 3,
+     "evidence": "Giao dịch đúng điều kiện pháp lý; 0 tranh chấp do lỗi quy trình"
+    },
+    {
+     "name": "Marketing số và CRM",
+     "level": 3,
+     "evidence": "Chỉ đạo kênh số; đọc số liệu chuyển đổi"
+    }
+   ],
+   "grade": "N2",
+   "jd": {
+    "purpose": "Đạt kế hoạch doanh số và thu tiền từng dự án với chi phí bán hàng trong ngân sách.",
+    "duties": "Nghiên cứu thị trường; đề xuất sản phẩm, giá bán, chính sách, tiến độ ra hàng; kế hoạch marketing.\nLựa chọn và quản lý sàn/đại lý; đàm phán hoa hồng; đào tạo sản phẩm.\nPhê duyệt giao dịch theo phân cấp; kiểm soát giữ chỗ – cọc – hợp đồng.\nBáo cáo bán hàng – thu tiền tuần; dự báo doanh thu cho Kế toán.",
+    "kpis": "Doanh số và thu tiền ≥ kế hoạch; chi phí bán hàng ≤ ngân sách; tỷ lệ chuyển đổi; tỷ lệ hủy cọc.",
+    "requirements": "≥ 7 năm kinh doanh BĐS, ≥ 3 năm quản lý; mạng lưới sàn phân phối tại Bắc Ninh và vùng lân cận.",
+    "aiTools": "CRM có AI chấm điểm khách hàng tiềm năng; phân tích thị trường, dự báo hấp thụ."
+   }
+  },
+  "HOME-SAL-02": {
+   "required": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 3,
+    "C4": 4,
+    "C5": 3,
+    "L1": 2,
+    "L2": 2,
+    "L3": 0,
+    "L4": 2
+   },
+   "specialist": [
+    {
+     "name": "Quy trình giao dịch BĐS và hợp đồng mua bán",
+     "level": 3,
+     "evidence": "Ra hợp đồng ≤ 3 ngày; hồ sơ đầy đủ, đúng mẫu"
+    },
+    {
+     "name": "Chăm sóc khách hàng, xử lý khiếu nại",
+     "level": 3,
+     "evidence": "Điểm hài lòng ≥ 4/5; khiếu nại tồn > 7 ngày = 0"
+    },
+    {
+     "name": "Thu tiền theo tiến độ và đối soát hoa hồng",
+     "level": 3,
+     "evidence": "Thu đúng hạn; đối soát hoa hồng không sai lệch"
+    },
+    {
+     "name": "Sử dụng CRM, chatbot và công cụ tự động",
+     "level": 3,
+     "evidence": "100% giao dịch trên hệ thống"
+    }
+   ],
+   "grade": "N4",
+   "jd": {
+    "purpose": "Mọi giao dịch đúng quy trình, đúng pháp lý, thu tiền đúng hạn; khách hàng hài lòng sau bán.",
+    "duties": "Tiếp nhận và xử lý giao dịch từ sàn: giữ chỗ, đặt cọc, hợp đồng mua bán, phụ lục.\nTheo dõi lịch thanh toán, phối hợp Kế toán nhắc thu; xử lý chuyển nhượng, thanh lý.\nBàn giao sản phẩm, hỗ trợ làm sổ; chăm sóc khách hàng, xử lý khiếu nại.\nĐối soát hoa hồng đại lý.",
+    "kpis": "Thời gian ra hợp đồng ≤ 3 ngày; tỷ lệ thu đúng hạn; điểm hài lòng khách hàng; số khiếu nại tồn > 7 ngày.",
+    "requirements": "≥ 3 năm giao dịch BĐS; hiểu hợp đồng mua bán nhà ở và thủ tục sổ đỏ.",
+    "aiTools": "Tự động tạo hợp đồng từ mẫu, chatbot CSKH 24/7, nhắc lịch thanh toán tự động."
+   }
+  },
+  "HOME-SAL-03": {
+   "required": {
+    "C1": 3,
+    "C2": 4,
+    "C3": 4,
+    "C4": 4,
+    "C5": 4,
+    "L1": 2,
+    "L2": 2,
+    "L3": 0,
+    "L4": 3
+   },
+   "specialist": [
+    {
+     "name": "Quảng cáo số (Meta, Google, Zalo) và tối ưu chi phí",
+     "level": 4,
+     "evidence": "Chi phí/khách hàng tiềm năng giảm theo quý; đạt số lead kế hoạch"
+    },
+    {
+     "name": "Nội dung và thương hiệu dự án (ảnh, video, AI tạo nội dung)",
+     "level": 3,
+     "evidence": "Bộ nhận diện dự án nhất quán; nội dung đúng pháp lý"
+    },
+    {
+     "name": "Vận hành CRM, chấm điểm và phân bổ khách hàng",
+     "level": 4,
+     "evidence": "Dữ liệu sạch; tỷ lệ chuyển đổi đo được theo kênh"
+    },
+    {
+     "name": "Tổ chức sự kiện bán hàng",
+     "level": 3,
+     "evidence": "Sự kiện mở bán đúng kế hoạch, trong ngân sách"
+    }
+   ],
+   "grade": "N3",
+   "jd": {
+    "purpose": "Nguồn khách hàng tiềm năng đủ và rẻ hơn thuê ngoài; thương hiệu dự án nhất quán.",
+    "duties": "Quản lý kênh số (website, Facebook, Zalo, YouTube), quảng cáo, nội dung, ảnh/video dự án.\nVận hành CRM: thu thập, làm sạch, phân bổ khách hàng cho đại lý; đo chuyển đổi từng kênh.\nTổ chức sự kiện mở bán, nhà mẫu, tài liệu bán hàng.\nPhối hợp thương hiệu Tập đoàn và fanpage Cát Tường.",
+    "kpis": "Chi phí/khách hàng tiềm năng; số khách hàng đủ điều kiện/tháng; tỷ lệ chuyển đổi thành giao dịch.",
+    "requirements": "≥ 3 năm marketing số, ưu tiên BĐS; thành thạo quảng cáo Meta/Google và CRM.",
+    "aiTools": "AI tạo nội dung, ảnh, video; tối ưu quảng cáo tự động; chấm điểm và phân bổ khách hàng tiềm năng."
+   }
+  },
+  "HOME-IC-01": {
+   "required": {
+    "C1": 5,
+    "C2": 4,
+    "C3": 4,
+    "C4": 4,
+    "C5": 4,
+    "L1": 3,
+    "L2": 4,
+    "L3": 2,
+    "L4": 3
+   },
+   "specialist": [
+    {
+     "name": "Kiểm toán nội bộ, kiểm soát nội bộ (COSO, 3 tuyến phòng vệ)",
+     "level": 4,
+     "evidence": "Kế hoạch kiểm soát theo rủi ro; kiến nghị được khắc phục ≥ 90%"
+    },
+    {
+     "name": "Kế toán, tài chính và hợp đồng xây dựng – BĐS",
+     "level": 4,
+     "evidence": "Hậu kiểm thanh toán, phát sinh, hoa hồng; phát hiện sai lệch có giá trị"
+    },
+    {
+     "name": "Phân tích dữ liệu và rà soát 100% giao dịch bằng AI",
+     "level": 4,
+     "evidence": "Thiết lập quy tắc rà soát; phát hiện bất thường tự động"
+    },
+    {
+     "name": "Độc lập, khách quan và kỹ năng phỏng vấn, báo cáo",
+     "level": 4,
+     "evidence": "Báo cáo thẳng Ban Kiểm soát Tập đoàn; kết luận có bằng chứng"
+    }
+   ],
+   "grade": "N2",
+   "jd": {
+    "purpose": "Phát hiện sớm sai lệch và rủi ro trọng yếu trước khi thành thiệt hại.",
+    "duties": "Xây dựng kế hoạch kiểm soát năm theo rủi ro; hậu kiểm hợp đồng, thanh toán, phát sinh, giao dịch bán hàng, hoa hồng.\nKiểm tra tuân thủ quy trình, phân cấp phê duyệt, pháp lý dự án và nghĩa vụ với khách hàng.\nDuy trì sổ đăng ký rủi ro; theo dõi khắc phục; đề xuất cải tiến quy trình.\nBáo cáo tháng cho Giám đốc Khối, quý cho Ban Kiểm soát Tập đoàn.",
+    "kpis": "Tỷ lệ kiến nghị được khắc phục đúng hạn; giá trị sai lệch phát hiện; số rủi ro trọng yếu bỏ sót (mục tiêu 0).",
+    "requirements": "Cử nhân kiểm toán/kế toán/luật; ≥ 5 năm kiểm toán hoặc KSNB, ưu tiên ngành xây dựng – BĐS; độc lập, có chính kiến.",
+    "aiTools": "AI rà soát 100% giao dịch theo quy tắc (thay vì chọn mẫu), phát hiện bất thường, đối chiếu hợp đồng với thanh toán."
+   }
+  }
+ }
+}

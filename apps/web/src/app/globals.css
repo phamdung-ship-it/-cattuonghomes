@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+@import '@home/ui/theme.css';
+
+@source '../../../../packages/ui/src';
+
+/* «Xuất PDF» prints the page as the old app did; report tables are wide, so print them landscape. */
+@media print {
+  @page { size: A4 landscape; margin: 10mm; }
+  /* The weekly report is the customer's A4 portrait document. */
+  @page a4-portrait { size: A4 portrait; margin: 12mm; }
+  .print-a4 { page: a4-portrait; }
+}

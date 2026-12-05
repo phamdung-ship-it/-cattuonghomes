@@ -1,0 +1,1 @@
+ALTER TABLE "sale_handover_notice" ADD COLUMN "kind" TEXT NOT NULL DEFAULT 'HANDOVER';

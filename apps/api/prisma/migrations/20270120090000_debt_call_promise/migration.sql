@@ -1,0 +1,1 @@
+ALTER TABLE "sale_debt_call" ADD COLUMN "channel" TEXT NOT NULL DEFAULT 'CALL', ADD COLUMN "answered_by" TEXT NOT NULL DEFAULT '', ADD COLUMN "response" TEXT NOT NULL DEFAULT '', ADD COLUMN "promised_amount" DECIMAL(18,0), ADD COLUMN "promise_status" TEXT NOT NULL DEFAULT '';

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.next/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+next-env.d.ts
+*.tsbuildinfo
+**/src/generated/
+apps/finance-web/public/firebase-messaging-sw.js
+data/
+.local-test/
+apps/api/.test-dist/
+scratchpad-ui/

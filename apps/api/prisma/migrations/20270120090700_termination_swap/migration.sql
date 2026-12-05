@@ -1,0 +1,1 @@
+ALTER TABLE "sale_termination" ADD COLUMN "swap_unit_id" UUID, ADD COLUMN "new_customer_id" UUID, ADD COLUMN "deduction" DECIMAL(18,0) NOT NULL DEFAULT 0, ADD COLUMN "deduction_note" TEXT NOT NULL DEFAULT '', ADD COLUMN "refund_plan_on" DATE, ADD COLUMN "accounting_at" TIMESTAMP(3), ADD COLUMN "accounting_by_id" UUID;

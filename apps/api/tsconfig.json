@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "types": [
+      "node",
+      "vitest/globals",
+      "multer"
+    ],
+    "target": "ES2023",
+    "noEmit": true
+  },
+  "include": [
+    "src",
+    "scripts",
+    "test"
+  ]
+}

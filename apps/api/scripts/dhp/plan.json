@@ -1,0 +1,1229 @@
+{
+  "source": "Đặc tả app quản lý dự án – Khu nhà ở xã hội Đại Hưng Phát, bản chốt 13/11/2026 (mục 4, 17, 18, 19); T1 = 01/04/2027 theo quyết định ngày 14/11/2026",
+  "project": {
+    "code": "08",
+    "t1On": "2027-04-01",
+    "months": 50,
+    "totalInvestment": "3862032973000"
+  },
+  "lots": [
+    {
+      "code": "G01",
+      "name": "Nhà ở xã hội khu OXH-01",
+      "scope": "CT-01 (399 căn), CT-02 (418 căn); 817 căn",
+      "startMonth": 3,
+      "endMonth": 32,
+      "marks": [
+        {
+          "month": 13,
+          "label": "Móng và hầm"
+        },
+        {
+          "month": 23,
+          "label": "Cất nóc"
+        },
+        {
+          "month": 32,
+          "label": "Bàn giao"
+        }
+      ],
+      "dependency": "Cần hạ tầng G07 giai đoạn 1 (T12) trước thi công thân; điện G08 trước bàn giao"
+    },
+    {
+      "code": "G02",
+      "name": "Nhà ở xã hội khu OXH-02",
+      "scope": "CT-03 (418 căn), CT-04 (209 căn); 627 căn",
+      "startMonth": 9,
+      "endMonth": 38,
+      "marks": [
+        {
+          "month": 19,
+          "label": "Móng"
+        },
+        {
+          "month": 29,
+          "label": "Cất nóc"
+        },
+        {
+          "month": 38,
+          "label": "Bàn giao"
+        }
+      ]
+    },
+    {
+      "code": "G03",
+      "name": "Nhà ở xã hội khu OXH-03",
+      "scope": "NOXH-03; 247 căn",
+      "startMonth": 18,
+      "endMonth": 44,
+      "marks": [
+        {
+          "month": 25,
+          "label": "Móng"
+        },
+        {
+          "month": 35,
+          "label": "Cất nóc"
+        },
+        {
+          "month": 44,
+          "label": "Bàn giao"
+        }
+      ]
+    },
+    {
+      "code": "G04",
+      "name": "Nhà văn hóa và trạm y tế",
+      "scope": "1 công trình",
+      "startMonth": 23,
+      "endMonth": 32,
+      "marks": [
+        {
+          "month": 32,
+          "label": "Bàn giao"
+        }
+      ]
+    },
+    {
+      "code": "G05",
+      "name": "Trung tâm thương mại",
+      "scope": "1 công trình 5 tầng",
+      "startMonth": 29,
+      "endMonth": 42,
+      "marks": [
+        {
+          "month": 42,
+          "label": "Khai thác"
+        }
+      ]
+    },
+    {
+      "code": "G06",
+      "name": "Trường mầm non và trường liên cấp",
+      "scope": "2 công trình",
+      "startMonth": 14,
+      "endMonth": 32,
+      "marks": [
+        {
+          "month": 32,
+          "label": "Bàn giao"
+        }
+      ],
+      "dependency": "Bàn giao trước năm học"
+    },
+    {
+      "code": "G07",
+      "name": "Hạ tầng kỹ thuật và cảnh quan",
+      "scope": "Giao thông, thoát nước, cấp nước, trạm xử lý nước thải, chiếu sáng, cảnh quan",
+      "startMonth": 2,
+      "endMonth": 46,
+      "marks": [
+        {
+          "month": 12,
+          "label": "Giai đoạn 1"
+        },
+        {
+          "month": 46,
+          "label": "Hoàn thành"
+        }
+      ]
+    },
+    {
+      "code": "G08",
+      "name": "Cấp điện trung thế",
+      "scope": "4 trạm biến áp 22/0,4 kV, khoảng 9.090 kVA",
+      "startMonth": 3,
+      "endMonth": 40,
+      "marks": [
+        {
+          "month": 18,
+          "label": "Đóng điện đợt 1"
+        },
+        {
+          "month": 28,
+          "label": "Đóng điện đợt 2"
+        },
+        {
+          "month": 38,
+          "label": "Đóng điện đợt 3"
+        }
+      ]
+    },
+    {
+      "code": "G09",
+      "name": "Nhà liền kề",
+      "scope": "9 dãy, 92 căn, 2 đợt",
+      "startMonth": 4,
+      "endMonth": 27,
+      "marks": [
+        {
+          "month": 19,
+          "label": "Bàn giao đợt 1"
+        },
+        {
+          "month": 27,
+          "label": "Bàn giao đợt 2"
+        }
+      ],
+      "dependency": "Cần điện G08 đợt 1 trước bàn giao T19"
+    }
+  ],
+  "milestones": [
+    {
+      "code": "M1",
+      "month": 2,
+      "at": "start",
+      "lot": "G07",
+      "name": "Khởi công G07",
+      "condition": "Lệnh khởi công G07 đã duyệt",
+      "after": [
+        "G07-05"
+      ]
+    },
+    {
+      "code": "M2",
+      "month": 3,
+      "at": "start",
+      "lot": "G01",
+      "name": "Khởi công G01",
+      "condition": "Lệnh khởi công G01 đã duyệt",
+      "after": [
+        "G01-05"
+      ]
+    },
+    {
+      "code": "M3",
+      "month": 12,
+      "at": "end",
+      "lot": "G07",
+      "name": "Xong hạ tầng giai đoạn 1",
+      "condition": "Biên bản nghiệm thu giai đoạn 1 G07 đã ký",
+      "after": [
+        "G07-13"
+      ]
+    },
+    {
+      "code": "M4",
+      "month": 13,
+      "at": "end",
+      "lot": "G01",
+      "name": "Xong móng và hầm G01",
+      "condition": "Nghiệm thu giai đoạn móng CT-01 và CT-02 đã ký",
+      "after": [
+        "G01-11"
+      ]
+    },
+    {
+      "code": "M5",
+      "month": 18,
+      "at": "end",
+      "lot": "G08",
+      "name": "Đóng điện trung thế đợt 1",
+      "condition": "Biên bản đóng điện đợt 1 G08",
+      "after": [
+        "G08-12"
+      ]
+    },
+    {
+      "code": "M6",
+      "month": 19,
+      "at": "end",
+      "lot": "G02",
+      "name": "Xong móng G02; bàn giao G09 đợt 1",
+      "condition": "Nghiệm thu móng CT-03, CT-04; biên bản bàn giao đợt 1",
+      "after": [
+        "G02-11",
+        "G09-12"
+      ]
+    },
+    {
+      "code": "M7",
+      "month": 23,
+      "at": "end",
+      "lot": "G01",
+      "name": "Cất nóc G01",
+      "condition": "Nghiệm thu bê tông sàn mái hai tháp",
+      "after": [
+        "G01-12"
+      ]
+    },
+    {
+      "code": "M8",
+      "month": 25,
+      "at": "end",
+      "lot": "G03",
+      "name": "Xong móng G03",
+      "condition": "Nghiệm thu giai đoạn móng NOXH-03",
+      "after": [
+        "G03-11"
+      ]
+    },
+    {
+      "code": "M9",
+      "month": 27,
+      "at": "end",
+      "lot": "G09",
+      "name": "Bàn giao G09 đợt 2",
+      "condition": "Đủ 92 căn có biên bản bàn giao",
+      "after": [
+        "G09-17"
+      ]
+    },
+    {
+      "code": "M10",
+      "month": 29,
+      "at": "end",
+      "lot": "G02",
+      "name": "Cất nóc G02",
+      "condition": "Nghiệm thu bê tông sàn mái",
+      "after": [
+        "G02-12"
+      ]
+    },
+    {
+      "code": "M11",
+      "month": 32,
+      "at": "end",
+      "lot": "G01",
+      "name": "Bàn giao G01, G04, G06",
+      "condition": "Văn bản chấp thuận nghiệm thu của cơ quan nhà nước và nghiệm thu phòng cháy cho cả ba gói",
+      "after": [
+        "G01-18",
+        "G04-12",
+        "G06-15"
+      ]
+    },
+    {
+      "code": "M12",
+      "month": 35,
+      "at": "end",
+      "lot": "G03",
+      "name": "Cất nóc G03",
+      "condition": "Nghiệm thu bê tông sàn mái",
+      "after": [
+        "G03-12"
+      ]
+    },
+    {
+      "code": "M13",
+      "month": 38,
+      "at": "end",
+      "lot": "G02",
+      "name": "Bàn giao G02; đóng điện đợt 3",
+      "condition": "Như M11 cho G02; biên bản đóng điện đợt 3",
+      "after": [
+        "G02-18",
+        "G08-16"
+      ]
+    },
+    {
+      "code": "M14",
+      "month": 42,
+      "at": "end",
+      "lot": "G05",
+      "name": "Khai thác G05",
+      "condition": "Như M11 cho G05",
+      "after": [
+        "G05-13"
+      ]
+    },
+    {
+      "code": "M15",
+      "month": 44,
+      "at": "end",
+      "lot": "G03",
+      "name": "Bàn giao G03",
+      "condition": "Như M11 cho G03",
+      "after": [
+        "G03-18"
+      ]
+    },
+    {
+      "code": "M16",
+      "month": 46,
+      "at": "end",
+      "lot": "G07",
+      "name": "Hoàn thành hạ tầng toàn khu",
+      "condition": "Nghiệm thu hoàn thành G07",
+      "after": [
+        "G07-23"
+      ]
+    },
+    {
+      "code": "M17",
+      "month": 50,
+      "at": "end",
+      "lot": null,
+      "name": "Quyết toán, kết thúc dự án",
+      "condition": "9 hợp đồng đã quyết toán; hồ sơ quyết toán vốn đã nộp",
+      "after": [
+        "G01-26",
+        "G02-26",
+        "G03-26",
+        "G04-20",
+        "G05-21",
+        "G06-23",
+        "G07-31",
+        "G08-25",
+        "G09-25"
+      ]
+    }
+  ],
+  "landUse": [
+    {
+      "name": "Nhà ở xã hội 01",
+      "symbol": "NOXH-01",
+      "landArea": "17618.3",
+      "floorArea": "105712",
+      "floorNote": "dịch vụ 11.624; căn hộ 94.088",
+      "lotCode": "G01",
+      "designCheck": "Tầng 1–2 dịch vụ, 3–21 căn hộ"
+    },
+    {
+      "name": "Nhà ở xã hội 02",
+      "symbol": "NOXH-02",
+      "landArea": "12790.6",
+      "floorArea": "78788",
+      "floorNote": "dịch vụ 8.222; căn hộ 70.566",
+      "lotCode": "G02",
+      "designCheck": ""
+    },
+    {
+      "name": "Nhà ở xã hội 03",
+      "symbol": "NOXH-03",
+      "landArea": "3704",
+      "floorArea": "26148",
+      "floorNote": "dịch vụ 2.626; căn hộ 23.522",
+      "lotCode": "G03",
+      "designCheck": ""
+    },
+    {
+      "name": "Nhà ở thấp tầng liền kề (9 lô đất, 92 căn)",
+      "symbol": "LK-01 đến LK-09",
+      "landArea": "8529.7",
+      "floorArea": "51178.2",
+      "floorNote": "6 tầng",
+      "lotCode": "G09",
+      "designCheck": ""
+    },
+    {
+      "name": "Công trình công cộng",
+      "symbol": "CC",
+      "landArea": "3006",
+      "floorArea": "2404.8",
+      "floorNote": "2 tầng",
+      "lotCode": "G04",
+      "designCheck": ""
+    },
+    {
+      "name": "Thương mại",
+      "symbol": "TM",
+      "landArea": "2005.8",
+      "floorArea": "4011.6",
+      "floorNote": "5 tầng",
+      "lotCode": "G05",
+      "designCheck": "Concept nội thất vẽ 5 tầng"
+    },
+    {
+      "name": "Trường mầm non",
+      "symbol": "TH-01",
+      "landArea": "3304",
+      "floorArea": "3964.8",
+      "floorNote": "3 tầng",
+      "lotCode": "G06",
+      "designCheck": ""
+    },
+    {
+      "name": "Trường liên cấp",
+      "symbol": "TH-02",
+      "landArea": "6601.4",
+      "floorArea": "7921.68",
+      "floorNote": "3 tầng",
+      "lotCode": "G06",
+      "designCheck": "Chưa có concept"
+    },
+    {
+      "name": "Cây xanh, công viên",
+      "symbol": "CX-01 đến CX-05",
+      "landArea": "11000.5",
+      "floorArea": null,
+      "floorNote": "",
+      "lotCode": "G07",
+      "designCheck": ""
+    },
+    {
+      "name": "Hạ tầng kỹ thuật",
+      "symbol": "HTKT",
+      "landArea": "1641",
+      "floorArea": null,
+      "floorNote": "",
+      "lotCode": "G07",
+      "designCheck": ""
+    },
+    {
+      "name": "Nghĩa trang",
+      "symbol": "NT",
+      "landArea": "1003.3",
+      "floorArea": null,
+      "floorNote": "",
+      "lotCode": "G07",
+      "designCheck": ""
+    },
+    {
+      "name": "Bãi để xe",
+      "symbol": "P-01 đến P-04",
+      "landArea": "1904.7",
+      "floorArea": null,
+      "floorNote": "",
+      "lotCode": "G07",
+      "designCheck": ""
+    },
+    {
+      "name": "Giao thông nội bộ",
+      "symbol": "GTNB",
+      "landArea": "21447.7",
+      "floorArea": null,
+      "floorNote": "",
+      "lotCode": "G07",
+      "designCheck": ""
+    }
+  ],
+  "contracts": [
+    {
+      "number": "28/2022/HĐ",
+      "group": "Khảo sát",
+      "name": "Khảo sát địa chất",
+      "contractor": "Công ty CP tư vấn xây dựng và thương mại Toàn Cương",
+      "value": "200000000",
+      "settledValue": "200000000",
+      "paid": "200000000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "1"
+    },
+    {
+      "number": "66/HĐKT/KSĐH",
+      "group": "Khảo sát",
+      "name": "Khảo sát địa hình tỷ lệ 1/500",
+      "contractor": "Công ty CP tư vấn xây dựng và thương mại Toàn Cương",
+      "value": "22000000",
+      "settledValue": "22000000",
+      "paid": "22000000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "2"
+    },
+    {
+      "number": "1207/2022/HĐ-TVKS",
+      "group": "Khảo sát",
+      "name": "Khảo sát bản đồ địa hình tỷ lệ 1/500",
+      "contractor": "Công ty CP tư vấn xây dựng và thương mại Toàn Cương",
+      "value": "47520000",
+      "settledValue": "47520000",
+      "paid": "47520000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "3"
+    },
+    {
+      "number": "288/2017/HĐ-TVXD",
+      "group": "Quy hoạch",
+      "name": "Tư vấn lập quy hoạch chi tiết tỷ lệ 1/500 và đề xuất dự án Khu nhà ở công nhân tại xã Thụy Hòa- Yên Phong, tỉnh Bắc Ninh",
+      "contractor": "Công ty cổ phần tư vấn đầu tư & phát triển Hạ Tầng Thăng Long",
+      "value": "355000000",
+      "settledValue": "150000000",
+      "paid": "150000000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "5"
+    },
+    {
+      "number": "01/2018/HĐTV/ĐHP-ĐTVN",
+      "group": "Quy hoạch",
+      "name": "Tư vấn lập hồ sơ quy hoạch TMB chi tiết 1/500",
+      "contractor": "Công ty Cổ phần tư vấn xây dựng công nghiệp và đô thị Việt Nam (VCC)",
+      "value": "450000000",
+      "settledValue": "122727272",
+      "paid": "122727272",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "6"
+    },
+    {
+      "number": "0807/2021/HĐGK/TN-CG",
+      "group": "Quy hoạch",
+      "name": "Hợp đồng thuê khoán chuyên gia: Lập quy hoạch TMB 1/500",
+      "contractor": "Chuyên gia cá nhân",
+      "value": "270000000",
+      "settledValue": "270000000",
+      "paid": "270000000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "7"
+    },
+    {
+      "number": "0108/2020/HĐTV",
+      "group": "Quy hoạch",
+      "name": "Tư vấn lập nhiệm vụ và đồ án quy hoạch chi tiết tỷ lệ 1/500",
+      "contractor": "Viện quy hoạch, kiến trúc Bắc Ninh",
+      "value": "292833000",
+      "settledValue": "287508763",
+      "paid": "287508763",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "8"
+    },
+    {
+      "number": "01/HĐ-TVXD",
+      "group": "Quy hoạch",
+      "name": "Cắm mốc ranh giới quy hoạch",
+      "contractor": "Công ty CP tư vấn xây dựng nông nghiệp và phát triển nông thôn Bắc Ninh",
+      "value": "29685000",
+      "settledValue": "30234000",
+      "paid": "30234000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "9"
+    },
+    {
+      "number": "2548/DHYP/DZ-CT",
+      "group": "Quy hoạch",
+      "name": "Tư vấn lập quy hoạch phối cảnh đô thị",
+      "contractor": "Công ty TNHH Kiến trúc Dzen",
+      "value": "144720000",
+      "settledValue": "144720000",
+      "paid": "72360000",
+      "status": "ACTIVE",
+      "signedOn": null,
+      "sourceRow": "9"
+    },
+    {
+      "number": "2904/2022/HĐ-TVXD",
+      "group": "Thiết kế cơ sở",
+      "name": "Tư vấn lập báo cáo nghiên cứu khả thi",
+      "contractor": "Công ty CP xây dựng Ailand",
+      "value": "1615610000",
+      "settledValue": "770851000",
+      "paid": "770851000",
+      "status": "SUSPENDED",
+      "signedOn": null,
+      "sourceRow": "10"
+    },
+    {
+      "number": "29041/2022/HĐ-TVXD",
+      "group": "Thiết kế cơ sở",
+      "name": "Tư vấn thiết kế cơ sở hạng mục phòng cháy chữa cháy",
+      "contractor": "Liên danh Aliand-Fisa",
+      "value": "215000000",
+      "settledValue": null,
+      "paid": "0",
+      "status": "SUSPENDED",
+      "signedOn": null,
+      "sourceRow": "11"
+    },
+    {
+      "number": "1511/2022/HĐ-TVXD",
+      "group": "Thiết kế cơ sở",
+      "name": "Tư vấn lập báo cáo nghiên cứu khả thi, thiết kế cơ sở, lập TMĐT, thiết kế bản vẽ thi công và lập tổng dự toán hạng mục trạm xử lý nước thải 1000m3/Ngđêm",
+      "contractor": "Công ty CP công nghệ xây dựng ACUD Việt Nam",
+      "value": "420000000",
+      "settledValue": null,
+      "paid": "56000000",
+      "status": "SUSPENDED",
+      "signedOn": null,
+      "sourceRow": "12"
+    },
+    {
+      "number": "254/2025/HĐTV/CT",
+      "group": "Thiết kế cơ sở",
+      "name": "Điều chỉnh thiết kế cơ sở",
+      "contractor": "Liên danh trung tâm tư vấn xây dựng công nghiệp và hạ tầng- Công ty Cổ phần kiến trúc và xây dựng AST (IBST)",
+      "value": "1300000000",
+      "settledValue": "1300000000",
+      "paid": "1300000000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "13"
+    },
+    {
+      "number": "1505/2025/HĐTV/CT",
+      "group": "Thiết kế bản vẽ thi công",
+      "name": "Tư vấn thiết kế bản vẽ thi công (bao gồm pccc)",
+      "contractor": "Liên danh công ty cổ phần khoa học công nghệ xây dựng- trung tâm tư vấn xây dựng công nghiệp và hạ tầng- công ty cổ phần đầu tư và tư vấn viễn đông (IBST)",
+      "value": "5346000000",
+      "settledValue": null,
+      "paid": "534600000",
+      "status": "ACTIVE",
+      "signedOn": null,
+      "sourceRow": "14"
+    },
+    {
+      "number": "25/2025/HĐTV/ĐHP-Homes",
+      "group": "Thiết kế bản vẽ thi công",
+      "name": "Thiết kế bản vẽ thi công (nội thất và cảnh quan)",
+      "contractor": "Công ty Cổ phần ABT Homes",
+      "value": "3029400000",
+      "settledValue": null,
+      "paid": "1514700000",
+      "status": "ACTIVE",
+      "signedOn": null,
+      "sourceRow": "15"
+    },
+    {
+      "number": "1008-2022/ĐHP-KB",
+      "group": "ĐTM",
+      "name": "Báo cáo đánh giá tác động môi trường",
+      "contractor": "CTCP MT và XD Kinh Bắc",
+      "value": "168056000",
+      "settledValue": "171168000",
+      "paid": "171168000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "16"
+    },
+    {
+      "number": "2608/HĐ-TT",
+      "group": "Thẩm tra",
+      "name": "Thẩm tra báo cáo nghiên cứu khả thi (thẩm tra thiết kế cơ sở, tổng mức đầu tư)",
+      "contractor": "Trung tâm kiểm định chất lượng và kinh tế xây dựng (KCX) Bắc Ninh",
+      "value": "256118760",
+      "settledValue": "256118760",
+      "paid": "256118760",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "17"
+    },
+    {
+      "number": "01/2026/HĐXD-TT",
+      "group": "Thẩm tra",
+      "name": "Thẩm tra thiết kế bản vẽ thi công",
+      "contractor": "Công ty Cổ phần tư vấn thiết kế CTXD Hải Phòng",
+      "value": "564158000",
+      "settledValue": null,
+      "paid": "169000000",
+      "status": "ACTIVE",
+      "signedOn": "2026-02-03",
+      "sourceRow": "18"
+    },
+    {
+      "number": "256/2026/HĐXD-TT",
+      "group": "Thẩm tra",
+      "name": "Tư vấn cập nhập thẩm tra tổng mức đầu tư công trình",
+      "contractor": "Trung tâm quản lý nhà và giám định xây dựng Bắc Ninh",
+      "value": "2160000",
+      "settledValue": "21600000",
+      "paid": "21600000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "19"
+    },
+    {
+      "number": null,
+      "group": "Thẩm tra",
+      "name": "Thẩm tra giá bán nhà",
+      "contractor": "Chưa chọn đơn vị",
+      "value": "319308282",
+      "settledValue": null,
+      "paid": "0",
+      "status": "DRAFT",
+      "signedOn": null,
+      "sourceRow": "20"
+    },
+    {
+      "number": "1509/2025/HĐTV/DHP",
+      "group": "Thẩm định",
+      "name": "Thẩm định báo cáo nghiên cứu khả thi (TKCS)",
+      "contractor": "Công ty Cổ phần tư vấn QLDA Việt Nam",
+      "value": "203708000",
+      "settledValue": "203708000",
+      "paid": "203708000",
+      "status": "CLOSED",
+      "signedOn": null,
+      "sourceRow": "21"
+    },
+    {
+      "number": null,
+      "group": "Thẩm định",
+      "name": "Thẩm định TKBVTC",
+      "contractor": "Chưa chọn đơn vị",
+      "value": "522964000",
+      "settledValue": null,
+      "paid": "0",
+      "status": "DRAFT",
+      "signedOn": null,
+      "sourceRow": "22"
+    }
+  ],
+  "legal": [
+    {
+      "issuedOn": "2017-07-21",
+      "dateText": "",
+      "number": "2373/UBND-XDCB",
+      "title": "Giới thiệu địa điểm lập quy hoạch, dự án",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2018-10-04",
+      "dateText": "",
+      "number": "1699/QĐ-UBND",
+      "title": "Phê duyệt kết quả lựa chọn nhà đầu tư",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2019-01-24",
+      "dateText": "",
+      "number": "04/HĐ-DASDĐ",
+      "title": "Hợp đồng dự án có sử dụng đất",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2022-04-01",
+      "dateText": "",
+      "number": "158/QĐ-UBND",
+      "title": "Phê duyệt quy hoạch chi tiết 1/500",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2023-01-16",
+      "dateText": "",
+      "number": "20/QĐ-UBND",
+      "title": "Phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2025-05-20",
+      "dateText": "",
+      "number": "05/PLHĐ-04/HĐ-DASDĐ",
+      "title": "Gia hạn hợp đồng 36 tháng",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2025-06-18",
+      "dateText": "",
+      "number": "Thư bảo lãnh BIDV",
+      "title": "Bảo lãnh thực hiện hợp đồng 16,5 tỷ đồng đến 18/07/2028",
+      "status": "Còn hiệu lực"
+    },
+    {
+      "issuedOn": "2025-09-25",
+      "dateText": "",
+      "number": "219/QĐ-UBND xã Tam Đa",
+      "title": "Thành lập Hội đồng bồi thường, hỗ trợ, tái định cư",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2025-11-25",
+      "dateText": "",
+      "number": "418.1 và 418.2/BC-TTKĐ2",
+      "title": "Thẩm tra báo cáo nghiên cứu khả thi",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2025-12-08",
+      "dateText": "",
+      "number": "32/2025/HĐKT-GPMB",
+      "title": "Hợp đồng thực hiện nhiệm vụ bồi thường với Ban QLDA xây dựng Yên Phong",
+      "status": "Đang thực hiện"
+    },
+    {
+      "issuedOn": null,
+      "dateText": "12/12/2025–06/02/2026",
+      "number": "3 biên bản",
+      "title": "Niêm yết, kết thúc niêm yết, lấy ý kiến phương án bồi thường",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2025-12-26",
+      "dateText": "",
+      "number": "1509-1/2025/BCTT-PMC",
+      "title": "Thẩm định báo cáo nghiên cứu khả thi",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2025-12-29",
+      "dateText": "",
+      "number": "06/PLHĐ-04/HĐ-DASDĐ",
+      "title": "Đổi cơ quan ký hợp đồng sang Ban QLDA dân dụng và PTĐT số 2",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2025-12-31",
+      "dateText": "",
+      "number": "68/2025/QĐ-ĐHP",
+      "title": "Phê duyệt dự án đầu tư xây dựng",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2026-01-05",
+      "dateText": "",
+      "number": "0501/DHP/QĐ-DA",
+      "title": "Phê duyệt dự án, tổng mức đầu tư 3.453.849.000.000 đồng",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2026-02-28",
+      "dateText": "",
+      "number": "2802/2026/CV-ĐHP",
+      "title": "Hỏi thủ tục chấp thuận đầu tư và điều chỉnh tổng mức đầu tư",
+      "status": "Chưa thấy trả lời"
+    },
+    {
+      "issuedOn": null,
+      "dateText": "05/03–15/03/2026",
+      "number": "2 biên bản",
+      "title": "Niêm yết lần hai phương án bồi thường",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2026-03-17",
+      "dateText": "",
+      "number": "56/BYP-GPMB",
+      "title": "Đề nghị thẩm định hồ sơ thu hồi đất, phương án bồi thường",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2026-04-14",
+      "dateText": "",
+      "number": "2974/SXD-QLN",
+      "title": "Yêu cầu chỉnh ranh giới trích lục theo quy hoạch được duyệt",
+      "status": "Cần kiểm tra đã chỉnh"
+    },
+    {
+      "issuedOn": "2026-06-10",
+      "dateText": "",
+      "number": "Biên bản thẩm định",
+      "title": "Thẩm định hồ sơ thu hồi đất, phương án bồi thường",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2026-06-16",
+      "dateText": "",
+      "number": "1606/DHP/QĐ-DA",
+      "title": "Phê duyệt điều chỉnh dự án, tổng dự toán 3.862.032.973.000 đồng",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2026-07-17",
+      "dateText": "",
+      "number": "13/TTr-PKT",
+      "title": "Tờ trình phê duyệt phương án bồi thường",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": "2026-07-29",
+      "dateText": "",
+      "number": "1586/QĐ-UBND xã Tam Đa",
+      "title": "Phê duyệt phương án bồi thường, hỗ trợ đợt 1",
+      "status": "Đã có"
+    },
+    {
+      "issuedOn": null,
+      "dateText": "Chưa có",
+      "number": "",
+      "title": "Quyết định giao đất",
+      "status": "Đang chờ"
+    },
+    {
+      "issuedOn": null,
+      "dateText": "Chưa có",
+      "number": "",
+      "title": "Giấy phép xây dựng",
+      "status": "Sau giao đất"
+    }
+  ],
+  "costBreakdown": [
+    {
+      "item": "Giải phóng mặt bằng",
+      "before": "31636512722",
+      "after": "38936064224"
+    },
+    {
+      "item": "Xây dựng",
+      "before": "2611069285656",
+      "after": "2663320716947"
+    },
+    {
+      "item": "Thiết bị",
+      "before": "296302959336",
+      "after": "311659499956"
+    },
+    {
+      "item": "Quản lý dự án",
+      "before": "26311718817",
+      "after": "26774821952"
+    },
+    {
+      "item": "Tư vấn",
+      "before": "73782504400",
+      "after": "74927057376"
+    },
+    {
+      "item": "Chi phí khác",
+      "before": "13254804726",
+      "after": "74239593766"
+    },
+    {
+      "item": "Dự phòng",
+      "before": "401491502111",
+      "after": "419595455654"
+    },
+    {
+      "item": "Lãi vay",
+      "before": null,
+      "after": "252579762698"
+    },
+    {
+      "item": "Tổng (làm tròn theo quyết định)",
+      "before": "3453849000000",
+      "after": "3862032973000"
+    }
+  ],
+  "clearance": [
+    {
+      "item": "Phương án được duyệt – tổng",
+      "amount": "39663641358",
+      "source": "QĐ 1586/QĐ-UBND",
+      "part": false
+    },
+    {
+      "item": "Bồi thường về đất",
+      "amount": "6121134000",
+      "source": "",
+      "part": true
+    },
+    {
+      "item": "Bồi thường hoa màu",
+      "amount": "657269100",
+      "source": "",
+      "part": true
+    },
+    {
+      "item": "Hỗ trợ ổn định đời sống",
+      "amount": "1050292800",
+      "source": "",
+      "part": true
+    },
+    {
+      "item": "Hỗ trợ đào tạo, chuyển đổi nghề",
+      "amount": "30605670000",
+      "source": "",
+      "part": true
+    },
+    {
+      "item": "Hỗ trợ chi phí đầu tư vào đất",
+      "amount": "451557000",
+      "source": "",
+      "part": true
+    },
+    {
+      "item": "Chi phí tổ chức thực hiện",
+      "amount": "777718458",
+      "source": "",
+      "part": true
+    },
+    {
+      "item": "Sổ nội bộ – đã đền bù trong phương án",
+      "amount": "29294885378",
+      "source": "GPMB_DHP.xlsx",
+      "part": false
+    },
+    {
+      "item": "Sổ nội bộ – đã đền bù ngoài phương án",
+      "amount": "17337441576",
+      "source": "GPMB_DHP.xlsx",
+      "part": false
+    },
+    {
+      "item": "Sổ nội bộ – chưa đền bù (đất công ích)",
+      "amount": "12129003690",
+      "source": "GPMB_DHP.xlsx",
+      "part": false
+    },
+    {
+      "item": "Sổ nội bộ – tổng",
+      "amount": "58761330644",
+      "source": "GPMB_DHP.xlsx",
+      "part": false
+    }
+  ],
+  "risks": [
+    {
+      "title": "Tiến độ 50 tháng lệch với hồ sơ đề xuất (hoàn thành hết Quý II/2028, không phân kỳ)",
+      "impact": "Vi phạm tiến độ đã cam kết với cơ quan nhà nước; ảnh hưởng bảo lãnh thực hiện hợp đồng dự án",
+      "level": "HIGH",
+      "owner": "HOME-PMO-02",
+      "measure": "Trình điều chỉnh tiến độ trong hồ sơ đề xuất và hợp đồng dự án trong T1–T3; báo cáo định kỳ ngày 20 hằng tháng theo phụ lục hợp đồng",
+      "signal": "Trạng thái thủ tục điều chỉnh tiến độ"
+    },
+    {
+      "title": "G03 hoặc G02 trượt tiến độ",
+      "impact": "Vượt T44, ăn vào thời gian quyết toán",
+      "level": "HIGH",
+      "owner": "HOME-PMO-01",
+      "measure": "Sẵn phương án khởi công G03 sớm ở T15 nếu móng G01 chậm quá 2 tháng",
+      "signal": "Độ trượt tiến độ G01, G02, G03"
+    },
+    {
+      "title": "Móng và hầm G01 rơi vào mùa mưa (T8–T13)",
+      "impact": "Hầm chung 15.649 m² thi công chậm, lùi mốc mở bán đợt 1",
+      "level": "MEDIUM",
+      "owner": "HOME-PMO-05",
+      "measure": "Khởi công cọc ngay khi chọn xong nhà thầu; duyệt biện pháp hạ nước, chống sạt hố đào trước T7",
+      "signal": "Ngày khởi công G01, nhật ký thời tiết"
+    },
+    {
+      "title": "Giao diện giữa 9 nhà thầu",
+      "impact": "Chồng lấn mặt bằng, đào đường nhiều lần, tranh chấp trách nhiệm",
+      "level": "MEDIUM",
+      "owner": "HOME-PMO-01",
+      "measure": "Một đầu mối tổng điều phối; ma trận giao diện và lịch chiếm dụng mặt bằng đưa vào từng hợp đồng",
+      "signal": "Ràng buộc liên gói trên tiến độ"
+    },
+    {
+      "title": "Vốn cao điểm T23–T32",
+      "impact": "Thiếu tiền thanh toán, nhà thầu giãn tiến độ",
+      "level": "HIGH",
+      "owner": "HOME-PMO-04",
+      "measure": "Kế hoạch vốn theo quý; hạn mức tín dụng ký trước T12; không tính tiền bán hàng chưa thu vào nguồn",
+      "signal": "Hồ sơ thanh toán chờ duyệt, giá trị đề nghị theo tháng"
+    },
+    {
+      "title": "Đóng điện đợt 1 chậm",
+      "impact": "Không chạy thử được thang máy, PCCC; chậm bàn giao G09 đợt 1 và G01",
+      "level": "MEDIUM",
+      "owner": "HOME-PMO-07",
+      "measure": "Cập nhật thỏa thuận với điện lực ngay T3; đợt 1 chỉ có 1 tháng đệm trước bàn giao G09",
+      "signal": "Tiến độ G08 đợt 1"
+    },
+    {
+      "title": "Nghiệm thu PCCC không đạt lần đầu",
+      "impact": "Mỗi lần làm lại mất 1–3 tháng mỗi gói",
+      "level": "MEDIUM",
+      "owner": "HOME-PMO-03",
+      "measure": "Tư vấn PCCC độc lập rà soát trước khi mời cơ quan kiểm tra; rút kinh nghiệm G01 cho G02, G03",
+      "signal": "Phiếu không phù hợp mở, kết quả nghiệm thu"
+    },
+    {
+      "title": "Tiến độ phần thương mại (G09, G05) vượt trước nhà ở xã hội",
+      "impact": "Vướng điều kiện bán hàng hoặc cam kết trong chấp thuận đầu tư",
+      "level": "MEDIUM",
+      "owner": "HOME-PMO-02",
+      "measure": "Bộ phận pháp lý đối chiếu tiến độ này với văn bản chấp thuận và quy định hiện hành trước khi phê duyệt",
+      "signal": "Tiến độ G05, G09 so với G01–G03"
+    },
+    {
+      "title": "Chọn thầu chậm (9 gói)",
+      "impact": "Khởi công trễ ngay từ đầu",
+      "level": "HIGH",
+      "owner": "HOME-PMO-04",
+      "measure": "Chọn thầu cuốn chiếu: G07, G01, G08, G09 trong T1–T3; các gói còn lại xong trước ngày khởi công 3 tháng",
+      "signal": "Cổng khởi công, bước lựa chọn nhà thầu của từng gói"
+    }
+  ],
+  "dossierAssignments": [
+    {
+      "scope": "Nhóm 01 Pháp lý dự án",
+      "codes": [
+        "01"
+      ],
+      "names": [],
+      "assignee": "Cường",
+      "helpers": "",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "Nhóm 03 Bồi thường, hỗ trợ, tái định cư",
+      "codes": [
+        "03"
+      ],
+      "names": [],
+      "assignee": "Hiếu",
+      "helpers": "",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "01.3.04 Giấy chứng nhận (sổ đỏ)",
+      "codes": [
+        "01.3.04"
+      ],
+      "names": [],
+      "assignee": "Hiếu",
+      "helpers": "",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "Thư mục «Pháp lý nội bộ» của mọi gói thầu và hợp đồng tư vấn",
+      "codes": [],
+      "names": [
+        "Pháp lý nội bộ"
+      ],
+      "assignee": "Cường",
+      "helpers": "",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "Hồ sơ yêu cầu, hồ sơ đề xuất",
+      "codes": [],
+      "names": [
+        "Hồ sơ yêu cầu",
+        "Hồ sơ đề xuất"
+      ],
+      "assignee": "Khánh Huyền",
+      "helpers": "",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "Hợp đồng và phụ lục (nhóm 04 và 05)",
+      "codes": [],
+      "names": [
+        "Hợp đồng và phụ lục"
+      ],
+      "assignee": "Khánh Huyền",
+      "helpers": "",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "Thanh quyết toán, chi thanh toán",
+      "codes": [],
+      "names": [
+        "Thanh quyết toán",
+        "Chi thanh toán"
+      ],
+      "assignee": "Huyên",
+      "helpers": "Phòng TCKT",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "Quản lý chất lượng",
+      "codes": [],
+      "names": [
+        "Quản lý chất lượng"
+      ],
+      "assignee": "Hương",
+      "helpers": "Luật",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "Bản vẽ hoàn công; nhóm 02 Thiết kế và quy hoạch",
+      "codes": [
+        "02"
+      ],
+      "names": [
+        "Bản vẽ hoàn công"
+      ],
+      "assignee": "Hương",
+      "helpers": "Luật",
+      "dueOn": "2026-11-23"
+    },
+    {
+      "scope": "01.2.06 Hồ sơ bán nhà, giá bán",
+      "codes": [
+        "01.2.06"
+      ],
+      "names": [],
+      "assignee": "Hương",
+      "helpers": "",
+      "dueOn": "2026-11-25"
+    }
+  ]
+}

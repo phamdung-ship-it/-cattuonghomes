@@ -1,0 +1,6 @@
+{
+  "name": "stream-json",
+  "version": "1.9.1-jsonl",
+  "description": "Line-JSON parser stand-in for minio (see jsonl/Parser.js)",
+  "license": "MIT"
+}

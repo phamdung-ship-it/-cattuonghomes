@@ -1,0 +1,5 @@
+ALTER TABLE "sale_customer_notice" ADD COLUMN "unit_ids" TEXT[] DEFAULT ARRAY[]::TEXT[],
+ADD COLUMN "fill_on" DATE,
+ADD COLUMN "to_on" DATE,
+ADD COLUMN "place" TEXT NOT NULL DEFAULT '',
+ADD COLUMN "pay_days" INTEGER NOT NULL DEFAULT 10;

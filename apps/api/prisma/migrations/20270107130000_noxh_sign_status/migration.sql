@@ -1,0 +1,1 @@
+ALTER TABLE "sale_noxh_file" ADD COLUMN "sign_status" TEXT NOT NULL DEFAULT 'NOT_REACHED';

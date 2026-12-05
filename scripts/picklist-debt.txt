@@ -1,0 +1,16 @@
+# API fields naming a state or kind that still take any text; fix one, drop its line (see check-picklists.mjs).
+apps/api/src/catalog/sources.controller.ts source
+apps/api/src/legal/templates.controller.ts kind
+apps/api/src/ops/hiring.controller.ts source
+apps/api/src/ops/kpi.controller.ts unit
+apps/api/src/ops/meetings.controller.ts unit
+apps/api/src/ops/purchase.controller.ts unit
+apps/api/src/positions/positions.controller.ts level
+apps/api/src/positions/positions.controller.ts level
+apps/api/src/sale/ban-stock.controller.ts source
+apps/api/src/sale/handovers.controller.ts state
+apps/api/src/sale/lease-market.controller.ts kind
+apps/api/src/sale/leases.controller.ts state
+apps/api/src/sale/pricing.controller.ts kind
+apps/api/src/site/payments.controller.ts unit
+apps/api/src/site/site-logs.controller.ts unit

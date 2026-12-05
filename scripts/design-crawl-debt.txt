@@ -1,0 +1,10 @@
+# Known design debt: one "<path> <kind>" per line, with the reason in a comment above it.
+# A calendar: a day with nothing due is an empty column by design.
+/lich-chi empty-col
+# Columns people fill during the period (review steps, P3); empty until the cycle runs.
+/danh-gia-quy empty-col
+/bang-luong empty-col
+# Filled by the document reader as each file in the inbox is read.
+/hop-nap empty-col
+# Cost, allocation and margin appear once the project's cost is entered and allocated.
+/gia-von empty-col
